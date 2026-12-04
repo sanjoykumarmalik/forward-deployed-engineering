@@ -1,2 +1,170 @@
-# forward-deployed-engineering
-Forward Deployed Engineering — A 21-Day Accelerated Executive Masterclass for Practice Heads, Delivery Heads and Technology Leaders. Master practice strategy, operating models, AI-native engineering, enterprise delivery, governance and practice scaling.
+<div align="center">
+
+![Forward Deployed Engineering — Practice & Delivery Model](assets/fde-masterclass-banner.png)
+
+# Forward Deployed Engineering
+
+## Practice & Delivery Model
+
+**21-Day Accelerated Executive Masterclass**
+
+For Practice Heads, Heads of Delivery and Technology Leaders
+
+![Duration: 21 days](https://img.shields.io/badge/Duration-21_Days-2b5cff?style=for-the-badge)
+![Level: Executive](https://img.shields.io/badge/Level-Executive-0d1530?style=for-the-badge)
+![Access: Open](https://img.shields.io/badge/Access-Open-2b5cff?style=for-the-badge)
+
+**Build the Practice. Engineer the Delivery Model. Scale Enterprise Value.**
+
+[View the Curriculum](#21-day-masterclass-curriculum) · [Learning Outcomes](#what-you-will-be-equipped-to-do) · [How to Learn](#how-to-use-this-masterclass)
+
+</div>
+
+---
+
+## Publication Progress
+
+**0 of 21 modules published.**
+
+The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
+
+Star this repository to bookmark it and use Watch to follow updates according to your GitHub notification preferences.
+
+## About the Masterclass
+
+Forward Deployed Engineering (FDE) is a customer-centric delivery model that integrates engineering, domain expertise, product thinking and customer proximity to translate enterprise opportunities into production outcomes and measurable business value.
+
+Establishing a successful FDE practice requires more than deploying engineers close to customers. It requires a differentiated practice strategy, a scalable operating model, disciplined production engineering, enterprise assurance, sustainable engagement economics and strong executive leadership.
+
+This **21-Day Accelerated Executive Masterclass** is designed to help practice and delivery leaders establish, operate, govern, commercialize, industrialize and scale enterprise FDE capabilities. It emphasizes actionable mental models, architectures, decision frameworks, playbooks and scenario-based executive solutioning rather than generic theoretical knowledge.
+
+## Who Should Attend?
+
+| Target audience | Leadership objective |
+|:---|:---|
+| Head of Practice / AI Practice Head | Establish, differentiate and scale a sustainable FDE practice |
+| Head of Delivery / Delivery Director | Build predictable, commercially viable, value-driven delivery capabilities |
+| CTO / Head of Technology | Align enterprise technology strategy with FDE execution |
+| Head of Engineering | Institutionalize AI-native engineering and production excellence |
+| Enterprise / Principal Architect | Design and govern scalable enterprise solution and capability architectures |
+| Client Partner / Account Leader | Shape strategic pursuits, expand accounts and realize customer value |
+| Transformation Leader | Drive adoption, organizational change and enterprise transformation |
+
+## The Executive Learning Journey
+
+| Phase | Days | Leadership capability |
+|:---|:---|:---|
+| 01 — Practice Foundations & Operating Model | 1–3 | Establish the FDE strategy, capability architecture and global delivery model |
+| 02 — Customer-to-Production Delivery & Assurance | 4–7 | Convert customer opportunities into secure, reliable production outcomes |
+| 03 — Commercial Excellence & Practice Industrialization | 8–12 | Build profitable engagements, talent systems, reusable IP and portfolio controls |
+| 04 — Strategic Consulting, Pursuits & Transformation | 13–17 | Shape enterprise opportunities, lead large deals and advise CXOs while scaling the practice and driving adoption |
+| 05 — Institutional Scaling, Recovery & Transformation Leadership | 18–20 | Industrialize capabilities, recover troubled engagements and establish transformation roadmaps |
+| 06 — Executive Leadership Capstone | 21 | Integrate practice architecture, boardroom decision-making and mastery assessment |
+
+## 21-Day Masterclass Curriculum
+
+This is the authoritative publication index. Select the learning link for any published module.
+
+### Phase 01 — Practice Foundations & Operating Model
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 01 | Executive mastery checkpoint & FDE delivery mental model | Upcoming | Coming soon |
+| 02 | FDE practice strategy, positioning & capability architecture | Upcoming | Coming soon |
+| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | Upcoming | Coming soon |
+
+### Phase 02 — Customer-to-Production Delivery & Assurance
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | Upcoming | Coming soon |
+| 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | Upcoming | Coming soon |
+| 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | Upcoming | Coming soon |
+| 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | Upcoming | Coming soon |
+
+### Phase 03 — Commercial Excellence & Practice Industrialization
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | Upcoming | Coming soon |
+| 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | Upcoming | Coming soon |
+| 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | Upcoming | Coming soon |
+| 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | Upcoming | Coming soon |
+| 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | Upcoming | Coming soon |
+
+### Phase 04 — Strategic Consulting, Pursuits & Transformation
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | Upcoming | Coming soon |
+| 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | Upcoming | Coming soon |
+| 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | Upcoming | Coming soon |
+| 16 | FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization | Upcoming | Coming soon |
+| 17 | FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership | Upcoming | Coming soon |
+
+### Phase 05 — Institutional Scaling, Recovery & Transformation Leadership
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | Upcoming | Coming soon |
+| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | Upcoming | Coming soon |
+| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | Upcoming | Coming soon |
+
+### Phase 06 — Executive Leadership Capstone
+
+| Day | Topic | Status | Learning material |
+|:---|:---|:---|:---|
+| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | Upcoming | Coming soon |
+
+## What You Will Be Equipped to Do
+
+- **Establish the practice:** Define a differentiated FDE strategy, capability model, organizational structure and global delivery architecture.
+- **Engineer customer outcomes:** Translate discovery, opportunity assessment and value engineering into production-ready enterprise solutions.
+- **Lead production engineering:** Establish AI-native SDLC, rapid delivery, reliability engineering and enterprise XOps capabilities.
+- **Govern enterprise assurance:** Embed security, risk management, Responsible AI and architecture governance into delivery.
+- **Drive commercial performance:** Design pricing models, manage engagement economics and profitability, and measure realized business value.
+- **Build and industrialize capabilities:** Develop talent, reusable IP, accelerators, platform capabilities and Centers of Excellence.
+- **Lead strategic accounts:** Shape large deals, manage pursuits, negotiate commercial solutions and expand strategic customer relationships.
+- **Scale enterprise transformation:** Orchestrate ecosystems, global expansion, change management and customer adoption.
+- **Exercise executive control:** Govern delivery portfolios, recover troubled engagements, advise CXOs and communicate with board-level stakeholders.
+
+## Learning Methodology
+
+| Learning asset | Practical purpose |
+|:---|:---|
+| Mental models | Develop executive judgment and structured decision-making |
+| Knowledge mind maps | Understand dependencies across practice and delivery capabilities |
+| Reference architectures | Design enterprise engineering, operating and delivery systems |
+| Decision frameworks | Evaluate alternatives, trade-offs and business constraints |
+| Best practices and anti-patterns | Institutionalize effective delivery and avoid recurring failure modes |
+| Scenario-based solutioning | Address commercial, organizational and technical challenges |
+| Executive playbooks | Translate strategic intent into operational action |
+| Practical assignments | Convert learning into actionable leadership deliverables |
+| Mastery assessments and boardroom simulation | Test integrated executive decision-making |
+
+## How to Use This Masterclass
+
+1. Begin with Day 1 once it is published to establish your executive leadership baseline.
+2. Follow the daily modules in sequence, or focus on a phase relevant to your leadership challenge.
+3. Apply the mental models, architectures and exercises to a real or representative enterprise engagement.
+4. Build a portfolio of leadership artifacts: practice strategy, operating model, delivery architecture, commercial model, assurance framework and scaling roadmap.
+5. Complete Day 21's executive capstone when available and assess your integrated leadership readiness.
+
+## Repository Navigation
+
+| Location | Purpose |
+|:---|:---|
+| [Curriculum](curriculum/) | Learning navigation and progressively released daily modules |
+| [Assets](assets/) | Masterclass branding and shared visual assets |
+
+Additional frameworks, reference architectures, playbooks and templates may be introduced as the masterclass evolves.
+
+## About the Author
+
+**Sanjoy Kumar Malik** — Senior Technology & Architecture Leader; TOGAF 10 Certified Enterprise Architecture Practitioner; AWS Certified Solutions Architect – Professional; creator of the 28-Category AI Architecture Decision Framework (28-CAADF).
+
+[GitHub Profile](https://github.com/sanjoykumarmalik) · [Personal Website](https://sanjoykumarmalik.com/)
+
+---
+
+[Back to Curriculum](#21-day-masterclass-curriculum)
