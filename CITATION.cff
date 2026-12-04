@@ -1,0 +1,41 @@
+
+cff-version: 1.2.0
+
+message: "If you reference this masterclass, please cite it as below."
+
+title: "Forward Deployed Engineering: Practice & Delivery Model"
+
+authors:
+  - family-names: "Malik"
+    given-names: "Sanjoy Kumar"
+
+repository-code: "https://github.com/sanjoykumarmalik/forward-deployed-engineering"
+
+url: "https://sanjoykumarmalik.com/"
+
+abstract: >
+  A 21-Day Accelerated Executive Masterclass designed
+  for Practice Heads, Heads of Delivery and Technology
+  Leaders to establish, operate, govern, commercialize,
+  industrialize and scale enterprise Forward Deployed
+  Engineering capabilities.
+
+keywords:
+  - Forward Deployed Engineering
+  - FDE
+  - Enterprise AI
+  - Practice Management
+  - Delivery Model
+  - AI-Native Engineering
+  - Enterprise Architecture
+  - Technology Leadership
+  - Enterprise Transformation
+  - Delivery Excellence
+
+preferred-citation:
+  type: generic
+  title: "Forward Deployed Engineering: Practice & Delivery Model"
+  authors:
+    - family-names: "Malik"
+      given-names: "Sanjoy Kumar"
+  url: "https://github.com/sanjoykumarmalik/forward-deployed-engineering"
