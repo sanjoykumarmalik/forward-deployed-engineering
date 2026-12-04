@@ -1,39 +1,22 @@
+# Masterclass Curriculum
 
-# 21-Day Accelerated Executive Masterclass
+**Forward Deployed Engineering — Practice & Delivery Model**
 
-## Forward Deployed Engineering — Practice & Delivery Model
+21-Day Accelerated Executive Masterclass
 
-Build the Practice. Engineer the Delivery Model. Scale Enterprise Value.
+The masterclass repository's [curriculum table](../README.md#21-day-masterclass-curriculum) is the authoritative index for all learning topics, publication status and daily learning links. Daily modules will appear in this directory as they are published.
 
-## About the Curriculum
+## Learning phases
 
-This curriculum is designed for Practice Heads, Heads of Delivery and Technology Leaders seeking to establish, operate, govern, commercialize and scale enterprise Forward Deployed Engineering capabilities.
+- [Phase 01 — Practice Foundations & Operating Model](../README.md#phase-01--practice-foundations--operating-model) — Days 1–3
+- [Phase 02 — Customer-to-Production Delivery & Assurance](../README.md#phase-02--customer-to-production-delivery--assurance) — Days 4–7
+- [Phase 03 — Commercial Excellence & Practice Industrialization](../README.md#phase-03--commercial-excellence--practice-industrialization) — Days 8–12
+- [Phase 04 — Strategic Consulting, Pursuits & Transformation](../README.md#phase-04--strategic-consulting-pursuits--transformation) — Days 13–17
+- [Phase 05 — Institutional Scaling, Recovery & Transformation Leadership](../README.md#phase-05--institutional-scaling-recovery--transformation-leadership) — Days 18–20
+- [Phase 06 — Executive Leadership Capstone](../README.md#phase-06--executive-leadership-capstone) — Day 21
 
-## Publication Strategy
+## Learning module organization
 
-The masterclass follows a progressive publication model. Each learning module will be released individually as part of the 21-day learning journey.
+Each published module will have its own numbered directory, for example `day-01/README.md`. The directories will be created at publication time rather than exposing empty or unfinished modules.
 
-GitHub serves as the canonical source for all masterclass learning materials.
-
-## Executive Learning Journey
-
-| Phase | Days | Focus |
-|:---|:---|:---|
-| 01 | 1–3 | Practice Foundations & Operating Model |
-| 02 | 4–7 | Customer-to-Production Delivery & Assurance |
-| 03 | 8–12 | Commercial Excellence & Practice Industrialization |
-| 04 | 13–17 | Strategic Consulting, Pursuits & Transformation |
-| 05 | 18–20 | Institutional Scaling, Recovery & Transformation Leadership |
-| 06 | 21 | Executive Leadership Capstone |
-
-## Publication Progress
-
-![Publication Progress](https://img.shields.io/badge/Published-0_of_21-2b5cff?style=for-the-badge)
-
-Individual learning modules will become available as they are officially published.
-
-Star and watch the masterclass repository to follow upcoming releases.
-
----
-
-[Back to Masterclass Home](../README.md)
+[View publication progress](../README.md#publication-progress) · [Back to Masterclass Home](../README.md)
