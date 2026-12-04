@@ -187,6 +187,24 @@ The learning materials are intended for professional development and educational
 
 Community feedback, constructive criticism, alternative perspectives and improvement suggestions are actively encouraged to enhance the quality, depth and practical relevance of the masterclass.
 
+### Community & Knowledge Navigation
+
+Engage with the masterclass community, explore learning resources and contribute to continuous knowledge improvement.
+
+| Resource | Purpose |
+|:---|:---|
+| [Masterclass Curriculum](curriculum/README.md) | Explore the 21-day executive learning journey |
+| [GitHub Discussions](https://github.com/sanjoykumarmalik/forward-deployed-engineering/discussions) | Exchange professional insights, ask questions and discuss enterprise challenges |
+| [GitHub Issues](https://github.com/sanjoykumarmalik/forward-deployed-engineering/issues) | Report content inaccuracies and suggest improvements |
+| [Citation](CITATION.cff) | Professional attribution and referencing |
+
+**Star** this repository to bookmark the masterclass,
+
+**Watch** to follow upcoming publications, and
+
+**Share** this open knowledge initiative with your professional network.
+
+
 ## About the Author
 
 **Sanjoy Kumar Malik** — Senior Technology & Architecture Leader; TOGAF 10 Certified Enterprise Architecture Practitioner; AWS Certified Solutions Architect – Professional; creator of the 28-Category AI Architecture Decision Framework (28-CAADF).
