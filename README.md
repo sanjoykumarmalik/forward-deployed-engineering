@@ -159,6 +159,34 @@ This is the authoritative publication index. Select the learning link for any pu
 
 Additional frameworks, reference architectures, playbooks and templates may be introduced as the masterclass evolves.
 
+## Open Knowledge Initiative
+
+The Forward Deployed Engineering Executive Masterclass is an open knowledge initiative dedicated to advancing enterprise engineering, technology leadership and delivery excellence through accessible, practical and continuously evolving learning resources.
+
+### Open Access
+
+- Completely free to access.
+- No registration or subscription required.
+- No paywall or paid membership requirements.
+- Accessible to technology professionals worldwide.
+- Community engagement and knowledge sharing encouraged.
+
+### Content Development Philosophy
+
+This masterclass adopts a human-led, AI-assisted knowledge engineering approach, combining enterprise architecture principles, technology leadership perspectives, structured research and practical scenario-based learning.
+
+Generative AI serves as an accelerator for knowledge synthesis, conceptual exploration, content development and editorial refinement, while human judgment and editorial oversight guide curriculum design, learning objectives, critical evaluation and enterprise applicability.
+
+The initiative is curated and maintained by **Sanjoy Kumar Malik**.
+
+### Continuous Improvement
+
+This masterclass is maintained as a living knowledge repository, with a commitment to technical accuracy, enterprise relevance and practical applicability.
+
+The learning materials are intended for professional development and educational purposes. Readers are encouraged to critically evaluate the concepts, frameworks and recommendations, exercise professional judgment and adapt them to their respective organizational and business contexts.
+
+Community feedback, constructive criticism, alternative perspectives and improvement suggestions are actively encouraged to enhance the quality, depth and practical relevance of the masterclass.
+
 ## About the Author
 
 **Sanjoy Kumar Malik** — Senior Technology & Architecture Leader; TOGAF 10 Certified Enterprise Architecture Practitioner; AWS Certified Solutions Architect – Professional; creator of the 28-Category AI Architecture Decision Framework (28-CAADF).
