@@ -764,9 +764,9 @@ Understanding these architectural differences enables enterprise leaders to desi
 
 | FDE Archetype | Architectural Mental Model |
 |:---|:---|
-| **Product-Led FDE** | Proprietary Product → Customer Deployment and Extension → Business Outcomes → Product Engineering → Product Evolution |
-| **Technology-Platform-Led FDE** | Technology Platform → Enterprise Solution Engineering → Business Outcomes → Platform Engineering → Platform Evolution |
-| **Services-Led FDE** | Business Opportunity → Enterprise Engineering and Transformation → Business Outcomes → Practice Industrialization → Practice Evolution |
+| **Product-Led FDE** | Product Capability Alignment → Client Immersion → Product Configuration and Extension → Production Deployment → Business Outcomes → Product Engineering → Product Evolution |
+| **Technology-Platform-Led FDE** | Platform Capability Alignment → Client Immersion → Enterprise Solution Engineering → Production Deployment → Business Outcomes → Platform Engineering → Platform Evolution |
+| **Services-Led FDE** | Business Opportunity → Client Immersion → Enterprise Engineering → Production Deployment → Business Outcomes → Practice Industrialization → Practice Evolution |
 
 The fundamental distinction lies in how each FDE archetype converts customer engagement experience into institutional capabilities that strengthen subsequent deployments.
 
