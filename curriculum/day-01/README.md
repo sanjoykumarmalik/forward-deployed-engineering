@@ -1100,9 +1100,9 @@ Internalize these ten mental models.
 |---|---|
 | Masterclass Home | [Forward Deployed Engineering](https://github.com/sanjoykumarmalik/forward-deployed-engineering) |
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
-| Previous Module | [Day 09 — FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-09) |
-| Current Module | Day 10 — FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture |
-| Next Module | Day 11 — FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower (Coming Soon) |
+| Previous Module | NA |
+| Current Module | Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model |
+| Next Module | Day 02 — FDE practice strategy, positioning & capability architecture (Coming Soon) |
 
 ## Community Engagement
 
@@ -1124,10 +1124,7 @@ Curated and maintained by **Sanjoy Kumar Malik**.
 [Curriculum](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) ·
 [Professional Website](https://sanjoykumarmalik.com/)
 
-**Day 10 of 21 | Phase 03 — Commercial Excellence & Practice Industrialization**
+**Day 1 of 21 | Phase 01 — Practice Foundations & Operating Model**
 
 </div>
-
-
-## Table of Contents
 
