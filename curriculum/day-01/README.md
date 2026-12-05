@@ -779,7 +779,7 @@ The fundamental distinction lies in how each FDE archetype converts customer eng
 <p align="left">
   <img src="images/fde-comparative-reference-architecture.png"
        alt="Comparative Reference Architecture"
-       width="75%">
+       width="100%">
 </p>
 <p align="left">
   <em>Figure — Comparative Architecture of the Three FDE Archetypes — illustrating the distinct architectural centers of gravity, value creation mechanisms, institutional learning destinations and continuous improvement feedback loops</em>
@@ -810,7 +810,7 @@ Every customer engagement should deliver measurable business outcomes while simu
 <p align="left">
   <img src="images/fde-leadership-fundamental-mental-model.png"
        alt="The Fundamental Leadership Mental Model"
-       width="75%">
+       width="100%">
 </p>
 <p align="left">
   <em>Figure — The Fundamental FDE Leadership Mental Model — converting customer engagement experience into sustainable institutional capability development</em>
@@ -919,7 +919,7 @@ A sustainable Services-Led FDE practice must continuously balance four strategic
 <p align="left">
   <img src="images/fde-leadership-balancing-model.png"
        alt="The Leadership Balancing Equation"
-       width="75%">
+       width="100%">
 </p>
 <p align="left">
   <em>Figure — The Services-Led FDE Leadership Balancing Model</em>
