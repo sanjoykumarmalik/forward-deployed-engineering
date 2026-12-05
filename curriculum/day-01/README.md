@@ -177,9 +177,9 @@ FDE models differ depending on what the organization owns and how it monetizes t
 | Dimension | Product-led | Platform-led | Services-led |
 | :--- | :--- | :--- | :--- |
 | Primary economic engine | Product revenue | Platform consumption or subscription | Services revenue and associated offerings |
-| Technology ownership | Proprietary platform | Provider platform | Multiple partner and client platforms |
+| Technology ownership | Proprietary product | Provider technology platform | Client, service provider and technology partners |
 | Deployment objective | Product-enabled business outcomes | Platform adoption and outcomes | Enterprise transformation outcomes |
-| Feedback destination | Product engineering | Product and research | Practice, accelerators and partner ecosystem |
+| Feedback destination | Product engineering | Platform engineering and research, where applicable | Practice CoE, engineering capabilities and partner ecosystem |
 | Scalability mechanism | Product standardization | Platform leverage | Reusable IP, pods and industrialized delivery |
 | Commercial risk | Product adoption | Platform consumption and adoption | Margin, utilization, scope and contractual outcomes |
 
