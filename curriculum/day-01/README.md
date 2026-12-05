@@ -94,7 +94,7 @@ Illustrative financial figures, staffing models, performance targets, assessment
 <p align="left">
   <img src="images/enterprise-fde-leadership-mind-map.png"
        alt="Enterprise FDE Leadership Mind Map"
-       width="60%">
+       width="60%"/>
 </p>
 
 *Eight interconnected leadership domains of an enterprise FDE practice.*
@@ -113,11 +113,11 @@ Your role is to balance these competing objectives.
 
 Traditional services delivery frequently starts with:
 
-![Enterprise FDE Leadership Mind Map](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/traditional-delivery-flow.png)
+![Traditional Services Delivery Flow](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/traditional-delivery-flow.png)
 
 FDE should start with:
 
-![Enterprise FDE Leadership Mind Map](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/fde-delivery-flow.png)
+![FDE Outcome-Centric Delivery Flow](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/fde-delivery-flow.png)
 
 The distinction is not that conventional engineering cannot produce outcomes. It is that FDE explicitly brings problem discovery, hands-on engineering, rapid feedback and outcome ownership closer together.
 
@@ -220,19 +220,19 @@ FDE models differ depending on what the organization owns and how it monetizes t
 | Scalability mechanism | Product standardization | Platform leverage | Reusable IP, pods and industrialized delivery |
 | Commercial risk | Product adoption | Platform consumption and adoption | Margin, utilization, scope and contractual outcomes |
 
+> **Architectural Note:** Each FDE archetype is represented through three complementary views: an architectural mental model describing value creation and institutional evolution, a reference architecture describing structural capabilities and relationships, and a value creation mechanism describing operational activities and continuous improvement. These views operate at different levels of abstraction and should not be interpreted as identical representations.
+
 ### 3.3 Product-led FDE reference architecture
 
 The Product-Led FDE model is centered around deploying, integrating, configuring and extending a proprietary product within the customer environment.
 
 The Forward Deployed Engineering team acts as a bridge between customer business requirements and core product engineering, ensuring that customer-specific requirements are addressed while continuously improving the product's capabilities, adaptability and market relevance.
 
-> **Architectural Note:** Each FDE archetype is represented through three complementary views: an architectural mental model describing value creation and institutional evolution, a reference architecture describing structural capabilities and relationships, and a value creation mechanism describing operational activities and continuous improvement. These views operate at different levels of abstraction and should not be interpreted as identical representations.
-
 #### Architectural Mental Model
 
 <p align="left">
   <img src="images/product-led-fde-mental-model.png"
-       alt="Architectural Mental Model"
+       alt="Product-Led FDE Architectural Mental Model"
        width="100%"/>
 </p>
 
@@ -344,7 +344,7 @@ The technology platform provides the foundational capabilities, while the Forwar
 
 <p align="left">
   <img src="images/platform-led-fde-mental-model.png"
-       alt="Architectural Mental Model"
+       alt="Technology-Platform-Led FDE Architectural Mental Model"
        width="100%"/>
 </p>
 
@@ -469,7 +469,7 @@ The enterprise FDE practice provides the organizational foundation required to d
 
 <p align="left">
   <img src="images/service-led-fde-mental-model.png"
-       alt="Architectural Mental Model"
+       alt="Services-Led FDE Architectural Mental Model"
        width="100%"/>
 </p>
 
@@ -791,7 +791,7 @@ No client-derived asset should be reused without appropriate contractual rights,
 
 > Every successful client engagement should not only create measurable business value but also strengthen the institutional capabilities, engineering excellence and commercial sustainability of the enterprise FDE practice.
 
-### 3.6. Architectural Comparison of the Three FDE Archetypes
+### 3.6 Architectural Comparison of the Three FDE Archetypes
 
 The three Forward Deployed Engineering archetypes share a common execution philosophy centered around customer immersion, business problem discovery, engineering excellence, production deployment and measurable business outcomes.
 
@@ -809,19 +809,19 @@ Understanding these architectural differences enables enterprise leaders to desi
 
 The fundamental distinction lies in how each FDE archetype converts customer engagement experience into institutional capabilities that strengthen subsequent deployments.
 
-- **Product-Led FDE:** Distinguish customer business value from the product organization's commercial outcomes, such as revenue growth and retention.
-- **Technology-Platform-Led FDE:** Distinguish customer business value from platform consumption and provider growth.
-- **Services-Led FDE:** Make the feedback relationship between the Enterprise FDE Practice, Practice Assets and FDE Pod explicit.
+- **Product-Led FDE:** Institutionalizes customer learning through product engineering and continuous product evolution.
+- **Technology-Platform-Led FDE:** Institutionalizes deployment learning through platform engineering and continuous platform evolution.
+- **Services-Led FDE:** Institutionalizes engagement learning through practice industrialization and continuous practice evolution.
 
 #### Unified Seven-Stage Architectural Framework
 
 <p align="left">
   <img src="images/fde-comparative-reference-architecture.png"
-       alt="Comparative Reference Architecture"
+       alt="Unified Seven-Stage Architectural Framework"
        width="100%"/>
 </p>
 <p align="left">
-  <em>Figure — Comparative Architecture of the Three FDE Archetypes — illustrating the distinct architectural centers of gravity, value creation mechanisms, institutional learning destinations and continuous improvement feedback loops</em>
+  <em>Figure — Unified Seven-Stage Architectural Framework for FDE, illustrating the common value creation lifecycle and the distinct engineering, institutionalization and evolution mechanisms of the three FDE archetypes.</em>
 </p>
 
 #### Consolidated Architectural Differences
@@ -902,7 +902,7 @@ The leadership focus is on continuously improving delivery efficiency, engineeri
 
 The three FDE archetypes are conceptual reference models rather than mutually exclusive organizational structures. An enterprise may adopt a hybrid FDE model that combines product-led, technology-platform-led and services-led capabilities based on its business strategy, technology ecosystem and commercial objectives.
 
-### 3.7. Strategic Implications for Global Technology Services Organizations
+### 3.7 Strategic Implications for Global Technology Services Organizations
 
 The economic engine, organizational objectives and scalability mechanisms of a Services-Led FDE practice differ fundamentally from those of Product-Led and Technology-Platform-Led FDE models.
 
@@ -1277,7 +1277,7 @@ Avoid committing to unrestricted fixed-price delivery when the problem, solution
 <p align="left">
   <img src="images/commercial-architecture.png"
        alt="Commercial architecture"
-       width="60%">
+       width="60%"/>
 </p>
 
 ### 7.4 FDE engagement economics — Worked model
@@ -1313,7 +1313,7 @@ For formulas containing a rate or margin, use the corresponding decimal fraction
 <p align="left">
   <img src="images/revenue-cost-contribution-flow.png"
        alt="Revenue Cost Contribution Flow"
-       width="50%">
+       width="50%"/>
 </p>
 
 > This is an illustrative contribution model before unallocated corporate overhead, taxes and other indirect costs. Actual gross margin definitions vary by organization.
@@ -1618,7 +1618,7 @@ An FDE-oriented response first identifies where engineering intervention can imp
 <p align="left">
   <img src="images/claims-intelligence-logical-architecture.png"
        alt="Enterprise solution architecture"
-       width="75%">
+       width="75%"/>
 </p>
 
 *Illustrative logical solution architecture with human authority retained for consequential claims decisions.*
@@ -1822,9 +1822,21 @@ Assuming each mature deployment pod generates $100,000 monthly revenue:
 
 You would therefore require approximately **17 fully revenue-generating pod equivalents** at steady state.
 
-At an illustrative 80% revenue-realization factor, the required capacity increases to approximately **21 staffed pod equivalents** (16.67 ÷ 0.80 = 20.84, rounded up).
+At an illustrative 80% revenue-realization factor:
 
-That does not mean recruiting 21 pods immediately. It means progressively building the capability in alignment with contracted demand, ramp-up periods, delivery dependencies and financial risk.
+```text
+Required staffed pod equivalents
+= Annual revenue / (Monthly pod revenue × 12 × Revenue realization factor)
+= $20,000,000 / ($100,000 × 12 × 0.80)
+= 20.8333
+= 21 staffed pod equivalents (rounded up)
+```
+
+This represents the required steady-state delivery capacity rather than an immediate recruitment target.
+
+The practice should progressively build this capacity in alignment with contracted demand, ramp-up periods, delivery dependencies and financial risk.
+
+Annualized steady-state revenue capacity should not be confused with actual revenue recognized during the first 12 months of practice establishment.
 
 ---
 
