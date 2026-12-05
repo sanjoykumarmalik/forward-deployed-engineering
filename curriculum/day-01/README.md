@@ -89,7 +89,7 @@ The distinction is not that conventional engineering cannot produce outcomes. It
 <p align="left">
   <img src="images/client-delivery-flowchart.png"
        alt="Traditional project-centric delivery"
-       width="55%">
+       width="60%">
 </p>
 
 #### FDE outcome-centric delivery
@@ -97,7 +97,7 @@ The distinction is not that conventional engineering cannot produce outcomes. It
 <p align="left">
   <img src="images/business-outcome-feedback-loop.png"
        alt="FDE outcome-centric delivery"
-       width="55%">
+       width="65%">
 </p>
 
 ### 2.2 Traditional delivery vs. FDE delivery
@@ -295,7 +295,126 @@ The FDE team should collaborate with product engineering and product leadership 
 > 
 ### 3.4 Technology-platform-led FDE reference architecture
 
+The Technology-Platform-Led FDE model is centered around enabling enterprises to build, integrate, deploy and operate business solutions using a technology platform.
+
+Unlike Product-Led FDE, which primarily focuses on deploying and extending an existing product, Technology-Platform-Led FDE focuses on engineering enterprise solutions using the platform's underlying capabilities, services, frameworks, APIs and developer tooling.
+
+The technology platform provides the foundational capabilities, while the Forward Deployed Engineering team translates those capabilities into production-ready enterprise solutions.
+
+#### Architectural Mental Model
+
+<p align="left">
+  <img src="images/platform-led-fde-mental-model.png"
+       alt="Architectural Mental Model"
+       width="100%">
+</p>
+
+The primary objective is to accelerate meaningful platform adoption by demonstrating measurable business outcomes through production-grade enterprise solutions.
+
+#### Reference Architecture
+
 ![Technology-platform-led FDE reference architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/technology-platform-led-reference-architecture.png)
+
+*Figure: Technology-Platform-Led FDE Reference Architecture — connecting customer-embedded solution engineering with foundational platform capabilities, enterprise enablement and continuous platform evolution.*
+
+#### Key Architectural Components
+
+| Architectural Component | Primary Responsibility |
+|:---|:---|
+| Client Enterprise | Provides business opportunities, operational workflows, enterprise systems, data and governance requirements. |
+| Forward Deployed Engineering Pod | Translates business problems into platform-enabled enterprise solutions. |
+| Technology Platform | Provides foundational technology capabilities, APIs, services, SDKs, frameworks and runtime environments. |
+| Solution Engineering | Designs and implements business applications, intelligent workflows, enterprise integrations and automation capabilities. |
+| Enterprise Enablement | Establishes operational readiness, governance, adoption, reliability and capability transfer. |
+| Platform Engineering | Develops and improves foundational platform capabilities, performance, reliability and developer experience. |
+| Platform Organization | Governs platform strategy, roadmap, research where applicable, ecosystem development and engineering standards. |
+| Deployment Feedback and Capability Gaps | Captures platform limitations, engineering challenges, integration requirements and emerging capability needs. |
+| Customer Business Value | Represents measurable business outcomes, sustainable platform utilization and enterprise adoption. |
+
+#### Value Creation Mechanism
+
+The Technology-Platform-Led FDE model creates a continuous value creation and platform improvement flywheel.
+
+<p align="left">
+  <img src="images/platform-led-fde-value-creation.png"
+       alt="Value Creation Mechanism"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — Technology-Platform-Led FDE Value Creation and Continuous Platform Improvement</em>
+</p>
+
+The value creation mechanism consists of seven interconnected activities:
+
+1. **Identify High-Value Enterprise Business Problems:** Immerse the FDE team in the customer environment to identify business challenges, operational inefficiencies and transformation opportunities that can benefit from platform-enabled engineering.
+
+2. **Map Business Requirements to Platform Capabilities:** Evaluate available platform services, APIs, frameworks and runtime capabilities against business requirements, architectural constraints and enterprise governance policies.
+
+3. **Engineer Platform-Enabled Enterprise Solutions:** Design and implement business applications, intelligent workflows, automation capabilities and enterprise solutions by leveraging appropriate platform capabilities.
+
+4. **Integrate with Existing Enterprise Systems:** Establish secure and reliable integration with enterprise applications, data platforms, identity systems and operational workflows.
+
+5. **Deploy, Operationalize and Drive Adoption:** Deploy production-ready solutions, establish operational controls, enable customer teams and measure adoption and business outcomes.
+
+6. **Capture Platform Limitations and Capability Gaps:** Identify recurring platform limitations, integration challenges, operational constraints and emerging capability requirements through real-world enterprise deployments.
+
+7. **Improve Platform Capabilities and Developer Experience:** Collaborate with platform engineering to translate validated deployment insights into platform enhancements, reusable engineering patterns and improved developer capabilities.
+
+#### Primary Success Metrics
+
+| Dimension | Key Performance Indicators |
+|:---|:---|
+| Customer Value | Realized business benefits and business outcome attainment |
+| Platform Adoption | Active production workloads, capability adoption and workload expansion |
+| Deployment Efficiency | Time to first value and time to production |
+| Platform Economics | Cost per successful outcome and sustainable platform consumption |
+| Engineering Excellence | Solution reliability, integration quality and operational performance |
+| Platform Evolution | Capability gaps resolved and reusable platform improvements |
+| Enterprise Enablement | Customer engineering autonomy and operational readiness |
+| Commercial Performance | Platform revenue, customer retention and workload expansion |
+
+#### Leadership Challenge — High Platform Adoption Without Measurable Business Value
+
+**Scenario**
+
+Enterprise customers adopt multiple platform capabilities and develop numerous prototypes, but very few workloads reach production or generate measurable business outcomes.
+
+Although platform consumption, developer activity and experimentation may increase, these activities do not necessarily translate into sustainable operational improvements or enterprise transformation.
+
+This creates a disconnect between platform adoption metrics and actual customer business value.
+
+**Solutioning Approach**
+
+Establish a value-driven platform adoption framework that connects platform capabilities with measurable enterprise business outcomes.
+
+| Stage | Leadership Intervention |
+|:---|:---|
+| Opportunity Qualification | Identify high-value, production-feasible business opportunities with measurable outcomes and accountable business sponsors. |
+| Capability Mapping | Select platform capabilities based on business requirements rather than technology availability. |
+| Rapid Experimentation | Validate business and technical hypotheses through bounded, evidence-driven experiments. |
+| Production Engineering | Establish enterprise integration, security, reliability, scalability and operational controls. |
+| Value Realization | Measure actual business outcomes against agreed baselines and success criteria. |
+| Platform Optimization | Improve solution performance, reliability, resource utilization and unit economics. |
+| Enterprise Expansion | Replicate validated production workloads across relevant business functions and enterprise environments. |
+| Capability Feedback | Communicate validated platform gaps, integration challenges and capability requirements to platform engineering. |
+
+The FDE team should collaborate with customer business stakeholders, enterprise technology teams and platform engineering to ensure that platform adoption translates into production-grade business capabilities and sustainable operational value.
+
+#### Best Practices
+
+- Prioritize measurable business outcomes over platform consumption.
+- Select platform capabilities based on architectural fitness and business requirements.
+- Maintain explicit boundaries between enterprise solution engineering and core platform engineering.
+- Establish production readiness criteria before scaling experimentation.
+- Create reusable platform integration patterns and solution accelerators.
+- Continuously optimize platform usage and solution-level unit economics.
+- Establish structured feedback mechanisms between FDE, platform engineering and research teams where applicable.
+- Enable customer engineering teams to independently operate and extend deployed solutions.
+- Protect customer data, intellectual property and confidential operational information.
+
+#### Leadership Principle
+
+> Platform adoption should be a consequence of successful business transformation, not a substitute for it.
 
 ### 3.5 Services-led FDE reference architecture
 
