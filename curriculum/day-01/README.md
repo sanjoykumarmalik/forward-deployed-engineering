@@ -189,6 +189,8 @@ The Product-Led FDE model is centered around deploying, integrating, configuring
 
 The Forward Deployed Engineering team acts as a bridge between customer business requirements and core product engineering, ensuring that customer-specific requirements are addressed while continuously improving the product's capabilities, adaptability and market relevance.
 
+> **Architectural Note:** Each FDE archetype is represented through three complementary views: an architectural mental model describing value creation and institutional evolution, a reference architecture describing structural capabilities and relationships, and a value creation mechanism describing operational activities and continuous improvement. These views operate at different levels of abstraction and should not be interpreted as identical representations.
+
 #### Architectural Mental Model
 
 <p align="left">
@@ -292,7 +294,7 @@ The FDE team should collaborate with product engineering and product leadership 
 #### Leadership Principle
 
 > Every successful customer deployment should strengthen the product ecosystem rather than increase product fragmentation.
-> 
+
 ### 3.4 Technology-platform-led FDE reference architecture
 
 The Technology-Platform-Led FDE model is centered around enabling enterprises to build, integrate, deploy and operate business solutions using a technology platform.
