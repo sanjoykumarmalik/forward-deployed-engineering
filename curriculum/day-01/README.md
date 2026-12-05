@@ -752,20 +752,197 @@ No client-derived asset should be reused without appropriate contractual rights,
 
 > Every successful client engagement should not only create measurable business value but also strengthen the institutional capabilities, engineering excellence and commercial sustainability of the enterprise FDE practice.
 
-### 3.6 The critical distinction for global IT services
+### 3.6. Architectural Comparison of the Three FDE Archetypes
 
-A product company may justify deployment engineering expenditure through increased product revenue. A services company needs its own sustainable commercial engine.
+The three Forward Deployed Engineering archetypes share a common execution philosophy centered around customer immersion, business problem discovery, engineering excellence, production deployment and measurable business outcomes.
 
-Consequently, you must simultaneously manage:
+However, they differ fundamentally in their architectural center of gravity, engineering responsibilities, commercial objectives, institutional learning mechanisms and scalability strategies.
 
-- Client business outcomes.
-- Engineering capability and production quality.
-- Engagement gross margin.
-- Delivery capacity and utilization.
-- Account expansion.
-- Creation of reusable practice assets.
+Understanding these architectural differences enables enterprise leaders to design an appropriate FDE operating model aligned with their organization's business strategy, technology ownership, commercial objectives and delivery capabilities.
 
-> **Leadership principle:** Do not blindly replicate a product company's FDE model within a services organization. Adapt the model to the organization's revenue engine, contractual responsibilities and delivery economics.
+#### Comparative Architectural Mental Model
+
+| FDE Archetype | Architectural Mental Model |
+|:---|:---|
+| **Product-Led FDE** | Proprietary Product → Customer Deployment and Extension → Business Outcomes → Product Engineering → Product Evolution |
+| **Technology-Platform-Led FDE** | Technology Platform → Enterprise Solution Engineering → Business Outcomes → Platform Engineering → Platform Evolution |
+| **Services-Led FDE** | Business Opportunity → Enterprise Engineering and Transformation → Business Outcomes → Practice Industrialization → Practice Evolution |
+
+The fundamental distinction lies in how each FDE archetype converts customer engagement experience into institutional capabilities that strengthen subsequent deployments.
+
+- **Product-Led FDE:** Institutionalizes customer learning through product evolution.
+- **Technology-Platform-Led FDE:** Institutionalizes deployment learning through platform evolution.
+- **Services-Led FDE:** Institutionalizes engagement learning through practice evolution.
+
+#### Comparative Reference Architecture
+
+<p align="left">
+  <img src="images/fde-comparative-reference-architecture.png"
+       alt="Comparative Reference Architecture"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — Comparative Architecture of the Three FDE Archetypes — illustrating the distinct architectural centers of gravity, value creation mechanisms, institutional learning destinations and continuous improvement feedback loops</em>
+</p>
+
+#### Consolidated Architectural Differences
+
+| Architectural Dimension | Product-Led FDE | Technology-Platform-Led FDE | Services-Led FDE |
+|:---|:---|:---|:---|
+| Architectural Center of Gravity | Proprietary product | Technology platform | Client business problem |
+| Primary Engineering Activity | Configure, integrate and extend | Architect, engineer and integrate | Discover, engineer, transform and industrialize |
+| Core Technology Ownership | Product organization | Platform organization | Client, service provider and technology partners |
+| Primary Reusable Capability | Product features and extensions | Platform services and engineering patterns | Accelerators, frameworks and industry solutions |
+| Engineering Feedback Destination | Product engineering | Platform engineering and research, where applicable | Practice Center of Excellence and engineering capabilities |
+| Primary Scalability Mechanism | Product standardization | Platform abstraction and leverage | Practice industrialization |
+| Economic Engine | Product revenue | Platform revenue and consumption | Services revenue and engagement margin |
+| Primary Technical Risk | Product fragmentation | Platform dependency and inefficient consumption | Excessive bespoke engineering |
+| Primary Commercial Risk | Low product adoption | Platform consumption without business value | Margin erosion and poor scalability |
+| Ultimate Customer Objective | Product-enabled business outcomes | Platform-enabled business outcomes | Enterprise transformation outcomes |
+| Organizational Evolution | Product evolution | Platform evolution | Practice evolution |
+
+#### The Fundamental Leadership Mental Model
+
+The three FDE archetypes share a common execution philosophy but differ fundamentally in how they institutionalize value.
+
+Every customer engagement should deliver measurable business outcomes while simultaneously strengthening the underlying organizational capabilities that enable subsequent engagements.
+
+<p align="left">
+  <img src="images/fde-leadership-fundamental-mental-model.png"
+       alt="The Fundamental Leadership Mental Model"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — The Fundamental FDE Leadership Mental Model — converting customer engagement experience into sustainable institutional capability development</em>
+</p>
+
+**Product-Led FDE — Strengthen the Product**
+
+> Every engagement should make the product stronger.
+
+Customer engagements provide opportunities to identify recurring requirements, product capability gaps, integration challenges and operational constraints.
+
+These insights should be systematically evaluated and translated into reusable product enhancements that improve product capabilities, reduce unnecessary customization and accelerate subsequent customer deployments.
+
+The leadership focus is on sustainable product evolution without compromising the integrity, maintainability and scalability of the core product.
+
+**Technology-Platform-Led FDE — Strengthen the Platform**
+
+> Every engagement should make the platform more capable.
+
+Enterprise deployments provide opportunities to identify platform limitations, integration challenges, operational requirements and emerging capability needs.
+
+Validated deployment learning should inform platform engineering, capability development, developer experience improvements and reusable engineering patterns.
+
+The leadership focus is on sustainable platform evolution driven by measurable enterprise business outcomes rather than platform consumption alone.
+
+**Services-Led FDE — Strengthen the Practice**
+
+> Every engagement should make the practice more scalable.
+
+Client engagements provide opportunities to identify recurring business problems, reusable architecture patterns, engineering accelerators, delivery methodologies and operational improvements.
+
+Eligible engagement learning should be systematically transformed into governed practice assets, reusable intellectual property, institutional engineering capabilities and scalable delivery mechanisms.
+
+The leadership focus is on continuously improving delivery efficiency, engineering excellence, commercial sustainability and practice scalability.
+
+#### Leadership Mental Model Summary
+
+| Leadership Dimension | Product-Led FDE | Technology-Platform-Led FDE | Services-Led FDE |
+|:---|:---|:---|:---|
+| What Must Become Stronger? | Product | Technology platform | Enterprise FDE practice |
+| What Must Be Captured? | Customer requirements and product capability gaps | Deployment insights and platform capability gaps | Engagement learning and reusable engineering patterns |
+| Where Must Learning Be Institutionalized? | Product engineering | Platform engineering | Practice Center of Excellence |
+| What Must Be Improved? | Product capabilities, extensibility and upgradeability | Platform capabilities, reliability and developer experience | Engineering capabilities, delivery methodologies and reusable assets |
+| How Is Repeatability Achieved? | Product standardization | Platform abstraction and reusable engineering patterns | Practice industrialization and global delivery leverage |
+| What Is the Long-Term Objective? | A stronger and more scalable product | A more capable and sustainable platform | A more scalable and commercially sustainable practice |
+
+#### Leadership Principle
+
+> Forward Deployed Engineering is not merely a mechanism for delivering customer-specific solutions. It is a continuous institutional capability-building mechanism through which every successful engagement creates measurable customer business value while strengthening the product, platform or practice that enables future engagements.
+
+The three FDE archetypes are conceptual reference models rather than mutually exclusive organizational structures. An enterprise may adopt a hybrid FDE model that combines product-led, technology-platform-led and services-led capabilities based on its business strategy, technology ecosystem and commercial objectives.
+
+### 3.7. Strategic Implications for Global Technology Services Organizations
+
+The economic engine, organizational objectives and scalability mechanisms of a Services-Led FDE practice differ fundamentally from those of Product-Led and Technology-Platform-Led FDE models.
+
+A product organization may justify forward deployed engineering investments through increased product adoption, recurring product revenue and customer retention.
+
+Similarly, a technology platform organization may justify these investments through increased production workloads, platform adoption, sustainable consumption and ecosystem expansion.
+
+A technology services organization, however, must establish an independently sustainable commercial and delivery engine that generates measurable client business value while maintaining engagement profitability and practice scalability.
+
+#### Leadership Imperatives
+
+The Head of Delivery must simultaneously manage the following interconnected dimensions.
+
+| Leadership Dimension | Strategic Imperative |
+|:---|:---|
+| Client Business Value | Deliver measurable and sustainable business outcomes. |
+| Engineering Excellence | Maintain production-grade engineering quality, reliability and architectural integrity. |
+| Commercial Sustainability | Maintain healthy engagement margins and sustainable practice economics. |
+| Capacity and Utilization | Balance billable delivery capacity with innovation, talent development and practice investments. |
+| Account Growth | Convert successful engagements into additional transformation opportunities. |
+| Practice Industrialization | Transform eligible engagement learning into reusable intellectual property, accelerators and institutional capabilities. |
+| Global Delivery Leverage | Optimize the distribution of engineering responsibilities between client-embedded pods and global delivery capabilities. |
+| Technology Ecosystem | Leverage appropriate technology platforms and partnerships without compromising architectural fitness. |
+| Talent Scalability | Develop a sustainable pipeline of deployment-ready engineers, architects and delivery leaders. |
+| Enterprise Governance | Maintain bounded engineering autonomy within contractual, architectural, security and regulatory constraints. |
+
+#### Strategic Leadership Decisions
+
+A global technology services organization should adapt the FDE model across the following strategic decision areas rather than directly replicating a product-led or technology-platform-led operating model.
+
+| Decision Area | Recommended Services-Led FDE Approach |
+|:---|:---|
+| Engagement Model | Customer-embedded, outcome-oriented engineering engagements |
+| Commercial Model | Paid discovery, bounded deployment commitments and evidence-based expansion |
+| Organizational Model | Federated practice governance with decentralized engagement execution |
+| Delivery Model | Client-embedded FDE pods supported by scalable global engineering capabilities |
+| Technology Strategy | Problem-driven technology selection and ecosystem leverage |
+| Engineering Strategy | Reusable architecture patterns, engineering accelerators and production-grade delivery |
+| Governance Strategy | Risk-proportionate governance and bounded engineering autonomy |
+| Investment Strategy | Balanced investment across billable delivery, talent development and practice industrialization |
+| Growth Strategy | Account expansion, industry specialization and repeatable solution offerings |
+| Performance Management | Balanced measurement of business outcomes, engineering excellence, commercial performance and practice scalability |
+
+#### The Leadership Balancing Equation
+
+A sustainable Services-Led FDE practice must continuously balance four strategic objectives:
+
+- Client Business Value
+- Engineering Excellence
+- Commercial Sustainability
+- Practice Scalability
+
+<p align="left">
+  <img src="images/fde-leadership-balancing-model.png"
+       alt="The Leadership Balancing Equation"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — The Services-Led FDE Leadership Balancing Model</em>
+</p>
+
+Optimizing one strategic objective in isolation may undermine the sustainability of the overall practice.
+
+| Isolated Optimization | Potential Unintended Consequence |
+|:---|:---|
+| Maximizing Client Value | Uncontrolled scope expansion and margin erosion |
+| Maximizing Engineering Excellence | Overengineering and delayed business value realization |
+| Maximizing Commercial Margins | Insufficient engineering investment and reduced delivery quality |
+| Maximizing Billable Utilization | Reduced capacity for innovation, mentoring and industrialization |
+| Maximizing Practice Standardization | Reduced adaptability to client-specific business requirements |
+| Maximizing Delivery Speed | Increased operational, architectural and compliance risks |
+
+The Head of Delivery must continuously manage these trade-offs at both the engagement and practice levels.
+
+#### Leadership Principle
+
+> Do not blindly replicate a Product-Led or Technology-Platform-Led FDE model within a technology services organization. Adapt the FDE operating model to the organization's economic engine, contractual responsibilities, engineering capabilities, client objectives and strategic growth ambitions.
+
+The ultimate objective is to establish an enterprise FDE practice that consistently delivers measurable client business value while continuously improving engineering excellence, commercial sustainability and institutional scalability.
 
 ---
 
