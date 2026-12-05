@@ -89,7 +89,7 @@ The distinction is not that conventional engineering cannot produce outcomes. It
 <p align="left">
   <img src="images/client-delivery-flowchart.png"
        alt="Traditional project-centric delivery"
-       width="60%">
+       width="60%"/>
 </p>
 
 #### FDE outcome-centric delivery
@@ -97,7 +97,7 @@ The distinction is not that conventional engineering cannot produce outcomes. It
 <p align="left">
   <img src="images/business-outcome-feedback-loop.png"
        alt="FDE outcome-centric delivery"
-       width="65%">
+       width="65%"/>
 </p>
 
 ### 2.2 Traditional delivery vs. FDE delivery
@@ -196,7 +196,7 @@ The Forward Deployed Engineering team acts as a bridge between customer business
 <p align="left">
   <img src="images/product-led-fde-mental-model.png"
        alt="Architectural Mental Model"
-       width="100%">
+       width="100%"/>
 </p>
 
 The primary objective is to maximize customer value through the proprietary product while minimizing unnecessary customization and product fragmentation.
@@ -226,7 +226,7 @@ The Product-Led FDE model creates a continuous value creation and product improv
 <p align="left">
   <img src="images/product-led-fde-value-creation.png"
        alt="Value Creation Mechanism"
-       width="75%">
+       width="75%"/>
 </p>
 <p align="left">
   <em>Figure — Product-Led FDE Value Creation and Continuous Product Improvement</em>
@@ -308,7 +308,7 @@ The technology platform provides the foundational capabilities, while the Forwar
 <p align="left">
   <img src="images/platform-led-fde-mental-model.png"
        alt="Architectural Mental Model"
-       width="100%">
+       width="100%"/>
 </p>
 
 The primary objective is to accelerate meaningful platform adoption by demonstrating measurable business outcomes through production-grade enterprise solutions.
@@ -340,7 +340,7 @@ The Technology-Platform-Led FDE model creates a continuous value creation and pl
 <p align="left">
   <img src="images/platform-led-fde-value-creation.png"
        alt="Value Creation Mechanism"
-       width="75%">
+       width="75%"/>
 </p>
 <p align="left">
   <em>Figure — Technology-Platform-Led FDE Value Creation and Continuous Platform Improvement</em>
@@ -433,7 +433,7 @@ The enterprise FDE practice provides the organizational foundation required to d
 <p align="left">
   <img src="images/service-led-fde-mental-model.png"
        alt="Architectural Mental Model"
-       width="100%">
+       width="100%"/>
 </p>
 
 The primary objective is to translate complex enterprise business problems into governed, production-grade business capabilities while continuously strengthening the scalability, differentiation and commercial sustainability of the FDE practice.
@@ -449,7 +449,7 @@ The Services-Led FDE model must optimize three interconnected dimensions:
 <p align="left">
   <img src="images/services-led-fde-reference-architecture.png"
        alt="Services-led FDE reference architecture"
-       width="75%">
+       width="75%"/>
 </p>
 <p align="left">
   <em>Figure — Services-Led FDE Reference Architecture — connecting client-embedded engineering with technology ecosystem partners, reusable practice assets, global delivery capabilities and enterprise practice governance to achieve business value and commercial sustainability</em>
@@ -613,7 +613,7 @@ The Services-Led FDE model creates a continuous value creation and practice indu
 <p align="left">
   <img src="images/service-led-fde-value-creation.png"
        alt="Value Creation Mechanism"
-       width="75%">
+       width="75%"/>
 </p>
 <p align="left">
   <em>Figure — Services-Led FDE Value Creation and Practice Industrialization</em>
@@ -718,7 +718,7 @@ Establish an integrated practice industrialization and scalable delivery framewo
 <p align="left">
   <img src="images/service-led-fde-practice-industrialization.png"
        alt="Practice Industrialization Architecture"
-       width="100%">
+       width="100%"/>
 </p>
 <p align="left">
   <em>Figure — Services-Led FDE Practice Industrialization Architecture — transforming engagement learning into governed and reusable institutional capabilities</em>
@@ -781,7 +781,7 @@ The fundamental distinction lies in how each FDE archetype converts customer eng
 <p align="left">
   <img src="images/fde-comparative-reference-architecture.png"
        alt="Comparative Reference Architecture"
-       width="100%">
+       width="100%"/>
 </p>
 <p align="left">
   <em>Figure — Comparative Architecture of the Three FDE Archetypes — illustrating the distinct architectural centers of gravity, value creation mechanisms, institutional learning destinations and continuous improvement feedback loops</em>
@@ -812,7 +812,7 @@ Every customer engagement should deliver measurable business outcomes while simu
 <p align="left">
   <img src="images/fde-leadership-fundamental-mental-model.png"
        alt="The Fundamental Leadership Mental Model"
-       width="100%">
+       width="100%"/>
 </p>
 <p align="left">
   <em>Figure — The Fundamental FDE Leadership Mental Model — converting customer engagement experience into sustainable institutional capability development</em>
@@ -921,7 +921,7 @@ A sustainable Services-Led FDE practice must continuously balance four strategic
 <p align="left">
   <img src="images/fde-leadership-balancing-model.png"
        alt="The Leadership Balancing Equation"
-       width="100%">
+       width="100%"/>
 </p>
 <p align="left">
   <em>Figure — The Services-Led FDE Leadership Balancing Model</em>
@@ -1247,6 +1247,8 @@ Avoid committing to unrestricted fixed-price delivery when the problem, solution
 
 The following illustrative monthly engagement model is denominated in USD. Replace the inputs to model the economics of another deployment pod.
 
+#### Input Assumptions
+
 | Input | Example value |
 | :--- | ---: |
 | Contracted monthly revenue | $100,000 |
@@ -1256,6 +1258,8 @@ The following illustrative monthly engagement model is denominated in USD. Repla
 | Travel and other direct cost | $2,000 |
 | Client rate reduction | 0% |
 | Target engagement margin | 30% |
+
+#### Calculated Outputs
 
 | Output | Formula | Example value |
 | :--- | :--- | :---: |
@@ -1387,7 +1391,7 @@ An FDE practice should deliberately accumulate and compound organizational knowl
 <p align="left">
   <img src="images/fde-practice-flywheel.png"
        alt="FDE Flywheel"
-       width="75%">
+       width="75%"/>
 </p>
 
 *Engagement experience becomes practice-level capability, improving subsequent delivery speed, quality and economics.*
@@ -1584,6 +1588,8 @@ An FDE-oriented response first identifies where engineering intervention can imp
 
 ### 11.4 Target business outcomes
 
+#### KPI
+
 | KPI | Baseline | Target |
 | :--- | ---: | ---: |
 | Average processing time | 48 hours | 12 hours |
@@ -1592,6 +1598,8 @@ An FDE-oriented response first identifies where engineering intervention can imp
 | Straight-through processing | 20% | 45% of eligible claims |
 | Manual rework rate | 15% | 7% |
 | User adoption | 0% | 85% of target users |
+
+#### Improvement area
 
 | Improvement area | Target improvement |
 | :--- | ---: |
@@ -1608,6 +1616,8 @@ Not every claim will immediately become eligible for the transformed workflow. A
 
 #### Worked business value model
 
+#### Input Assumptions
+
 | Input | Example value |
 | :--- | ---: |
 | Annual claims volume | 500,000 |
@@ -1615,6 +1625,8 @@ Not every claim will immediately become eligible for the transformed workflow. A
 | Initial transformation investment | $1,200,000 |
 | Incremental annual operating cost | $400,000 |
 | Effective workflow coverage | 70% |
+
+#### Calculated Outputs
 
 | Output | Formula | Example value |
 | :--- | :--- | ---: |
