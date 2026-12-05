@@ -185,8 +185,114 @@ FDE models differ depending on what the organization owns and how it monetizes t
 
 ### 3.3 Product-led FDE reference architecture
 
+The Product-Led FDE model is centered around deploying, integrating, configuring and extending a proprietary product within the customer environment.
+
+The Forward Deployed Engineering team acts as a bridge between customer business requirements and core product engineering, ensuring that customer-specific requirements are addressed while continuously improving the product's capabilities, adaptability and market relevance.
+
+#### Architectural Mental Model
+
+<p align="left">
+  <img src="images/product-led-fde-mental-model.png"
+       alt="Architectural Mental Model"
+       width="100%">
+</p>
+
+The primary objective is to maximize customer value through the proprietary product while minimizing unnecessary customization and product fragmentation.
+
+#### Reference Architecture
+
 ![Product-led FDE reference architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/product-led-reference-architecture.png)
 
+#### Key Architectural Components
+
+| Architectural Component | Primary Responsibility |
+|:---|:---|
+| Client Enterprise | Provides business context, operational workflows, requirements, data and existing systems. |
+| Forward Deployed Engineering Pod | Discovers customer problems and deploys, integrates and extends product capabilities. |
+| Proprietary Product | Provides the core functional and technical capabilities. |
+| Extension and Integration Layer | Supports customer-specific requirements through governed APIs, plugins, connectors and extension mechanisms. |
+| Customer Enablement | Drives product adoption, operational readiness and user proficiency. |
+| Product Engineering | Develops, maintains and enhances the core product. |
+| Product Organization | Governs product strategy, roadmap, architecture, engineering standards and release management. |
+| Customer Feedback and Operational Learning | Captures capability gaps, recurring requirements, operational challenges and adoption barriers. |
+| Customer Business Value | Represents measurable customer outcomes and sustainable product adoption. |
+
+#### Value Creation Mechanism
+
+The Product-Led FDE model creates a continuous value creation and product improvement flywheel.
+
+<p align="left">
+  <img src="images/product-led-fde-value-creation.png"
+       alt="Value Creation Mechanism"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — Product-Led FDE Value Creation and Continuous Product Improvement</em>
+</p>
+
+The value creation mechanism consists of seven interconnected activities:
+
+1. **Understand Customer Business Problems:** Immerse the FDE team in the customer environment to understand business objectives, operational workflows and existing challenges.
+
+2. **Deploy and Configure the Proprietary Product:** Map customer requirements to existing product capabilities and configure the product accordingly.
+
+3. **Extend Capabilities Through Governed Interfaces:** Address customer-specific requirements using supported APIs, plugins, connectors and extension mechanisms.
+
+4. **Deliver Measurable Customer Business Outcomes:** Operationalize the deployed capabilities and measure their contribution to agreed business objectives.
+
+5. **Capture Recurring Requirements and Capability Gaps:** Identify common customer requirements, product limitations and operational challenges.
+
+6. **Generalize Requirements into Product Capabilities:** Collaborate with product engineering to translate recurring requirements into reusable product enhancements.
+
+7. **Improve Subsequent Customer Deployments:** Leverage enhanced product capabilities to accelerate future deployments, reduce customization effort and improve customer outcomes.
+
+#### Primary Success Metrics
+
+| Dimension | Key Performance Indicators |
+|:---|:---|
+| Customer Value | Business outcome attainment and realized benefits |
+| Product Adoption | Active usage, feature adoption and workflow coverage |
+| Deployment Efficiency | Time to first value and time to production |
+| Product Scalability | Standard capability coverage and deployment repeatability |
+| Product Evolution | Reusable product enhancements originating from customer engagements |
+| Commercial Performance | Product revenue growth, customer retention and expansion |
+| Engineering Sustainability | Customization debt, upgrade compatibility and maintenance effort |
+
+#### Leadership Challenge — Excessive Customer-Specific Customization
+
+**Scenario**
+
+Customer-specific requirements increasingly result in bespoke implementations, making the proprietary product difficult to maintain, upgrade and scale.
+
+Over time, excessive customization creates product fragmentation, increases engineering complexity and undermines the economic advantages of a standardized product.
+
+**Solutioning Approach**
+
+Establish a governed product extension architecture that classifies customer requirements into four categories.
+
+| Requirement Category | Recommended Treatment |
+|:---|:---|
+| Existing Product Capability | Address through product configuration. |
+| Customer-Specific Integration | Implement through governed APIs and connectors. |
+| Customer-Specific Functionality | Implement through supported extension mechanisms. |
+| Recurring Cross-Customer Requirement | Evaluate for inclusion in the core product roadmap. |
+
+The FDE team should collaborate with product engineering and product leadership to ensure that customer-specific requirements are addressed without compromising the integrity, maintainability and scalability of the core product.
+
+#### Best Practices
+
+- Prefer configuration over customization.
+- Maintain a clear separation between core product capabilities and customer-specific extensions.
+- Avoid customer-specific forks of the core product.
+- Establish formal feedback mechanisms between FDE and product engineering teams.
+- Protect product upgradeability and backward compatibility.
+- Prioritize reusable product enhancements over isolated customer-specific implementations.
+- Share customer-derived learning only within contractual, confidentiality and data governance boundaries.
+
+#### Leadership Principle
+
+> Every successful customer deployment should strengthen the product ecosystem rather than increase product fragmentation.
+> 
 ### 3.4 Technology-platform-led FDE reference architecture
 
 ![Technology-platform-led FDE reference architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/technology-platform-led-reference-architecture.png)
