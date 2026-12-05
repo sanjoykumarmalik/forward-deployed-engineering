@@ -958,7 +958,7 @@ Record an action for each capability where your current evidence does not suppor
 ## Continue Your Learning Journey
 
 | Navigation | Learning Module |
-|---|---|
+|:---|:---|
 | Masterclass Home | [Forward Deployed Engineering](https://github.com/sanjoykumarmalik/forward-deployed-engineering) |
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) |
