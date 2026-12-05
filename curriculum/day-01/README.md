@@ -418,7 +418,339 @@ The FDE team should collaborate with customer business stakeholders, enterprise 
 
 ### 3.5 Services-led FDE reference architecture
 
-![Services-led FDE reference architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/services-led-fde-reference-architecture.png)
+The Services-Led FDE model is centered around solving complex enterprise business problems through customer-embedded engineering, enterprise integration, domain expertise and scalable global delivery capabilities.
+
+Unlike Product-Led FDE, which focuses on deploying and extending a proprietary product, or Technology-Platform-Led FDE, which focuses on engineering solutions using a specific technology platform, Services-Led FDE begins with the client's business problem and selects the most appropriate combination of technologies, platforms, engineering capabilities and delivery approaches.
+
+The Forward Deployed Engineering team acts as a bridge between client business objectives, enterprise technology capabilities, global engineering resources and institutional practice capabilities.
+
+The enterprise FDE practice provides the organizational foundation required to deliver measurable business outcomes while maintaining engineering excellence, commercial sustainability and delivery scalability.
+
+#### Architectural Mental Model
+
+<p align="left">
+  <img src="images/service-led-fde-mental-model.png"
+       alt="Architectural Mental Model"
+       width="100%">
+</p>
+
+The primary objective is to translate complex enterprise business problems into governed, production-grade business capabilities while continuously strengthening the scalability, differentiation and commercial sustainability of the FDE practice.
+
+The Services-Led FDE model must optimize three interconnected dimensions:
+
+- **Client Business Value:** Deliver measurable business outcomes and sustainable operational improvements.
+- **Engagement Economics:** Maintain commercially sustainable delivery through effective resource utilization, cost management and engineering productivity.
+- **Practice Scalability:** Transform engagement-specific learning into reusable intellectual property, engineering patterns, accelerators and institutional capabilities.
+
+#### Reference Architecture
+
+<p align="left">
+  <img src="images/services-led-fde-reference-architecture.png"
+       alt="Services-led FDE reference architecture"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — Services-Led FDE Reference Architecture — connecting client-embedded engineering with technology ecosystem partners, reusable practice assets, global delivery capabilities and enterprise practice governance to achieve business value and commercial sustainability</em>
+</p>
+
+#### Key Architectural Components
+
+| Architectural Component | Primary Responsibility |
+|:---|:---|
+| Client Enterprise | Provides business objectives, operational workflows, users, enterprise data, existing systems and organizational constraints. |
+| Forward Deployed Engineering Pod | Discovers business problems, designs solutions, engineers enterprise capabilities, manages deployment and drives operational adoption. |
+| Platform Partners | Provide foundational technology capabilities across AI, cloud, data, application platforms and enterprise technology ecosystems. |
+| Practice Assets | Provide reusable intellectual property, reference architectures, engineering patterns, accelerators, frameworks and delivery tools. |
+| Global Delivery | Provides scalable engineering, integration, testing, production operations and specialized technical capabilities. |
+| Enterprise FDE Practice | Governs practice strategy, engineering standards, talent development, delivery governance, engagement economics and practice industrialization. |
+| Business Value and Commercial Sustainability | Represents the combined achievement of measurable client business outcomes and sustainable commercial performance for the service provider. |
+
+#### Architectural Component Responsibilities
+
+**Client Enterprise**
+
+The Client Enterprise represents the business and technology environment within which the FDE engagement operates.
+
+It provides the operational context necessary for identifying business opportunities, understanding existing constraints and engineering solutions that create measurable business value.
+
+Key responsibilities include:
+
+- Define business objectives and transformation priorities.
+- Provide access to relevant business stakeholders and operational users.
+- Enable authorized access to enterprise data, applications and systems.
+- Establish business outcome baselines and success criteria.
+- Participate in solution validation and operational feedback.
+- Provide business sponsorship and decision-making authority.
+- Support organizational adoption and operational transition.
+
+**Forward Deployed Engineering Pod**
+
+The Forward Deployed Engineering Pod represents the primary unit of business value delivery.
+
+It operates within the client environment and combines business discovery, enterprise architecture, hands-on engineering, deployment and adoption capabilities.
+
+Key responsibilities include:
+
+- Conduct client immersion and business workflow discovery.
+- Identify and validate high-value business problems.
+- Define business and technical hypotheses.
+- Design enterprise solution architectures.
+- Engineer and integrate production-grade capabilities.
+- Coordinate specialized engineering resources.
+- Establish production readiness and operational controls.
+- Drive user adoption and business value realization.
+- Capture engagement learning and reusable engineering patterns.
+
+The FDE Pod maintains end-to-end delivery accountability within its agreed engagement scope and decision authority.
+
+**Platform Partners**
+
+Platform Partners provide the foundational technology capabilities required to engineer enterprise solutions.
+
+These capabilities may include:
+
+- Artificial intelligence and machine learning platforms.
+- Cloud infrastructure and platform services.
+- Enterprise data platforms.
+- Application development platforms.
+- Integration and automation platforms.
+- Security and identity platforms.
+- Engineering and developer productivity platforms.
+
+The FDE team evaluates and selects platform capabilities based on business requirements, architectural fitness, enterprise constraints, operational requirements and commercial considerations.
+
+Technology selection should remain problem-driven rather than vendor-driven.
+
+**Practice Assets**
+
+Practice Assets represent the reusable institutional capabilities developed, validated and maintained by the enterprise FDE practice.
+
+These assets accelerate solution engineering, improve delivery consistency, reduce implementation effort and strengthen commercial sustainability.
+
+Typical practice assets include:
+
+| Asset Category | Representative Assets |
+|:---|:---|
+| Intellectual Property | Proprietary frameworks, reusable software components and solution accelerators |
+| Reference Architectures | Enterprise AI, data, cloud, application and integration architecture patterns |
+| Engineering Patterns | Security, scalability, reliability, integration and deployment patterns |
+| Engineering Accelerators | Infrastructure modules, integration connectors, reusable services and engineering harnesses |
+| Evaluation Frameworks | Quality assessment, AI evaluation and regression testing frameworks |
+| Delivery Methodologies | Discovery frameworks, engagement playbooks and production readiness assessments |
+| Governance Frameworks | Architecture governance, security controls, risk management and compliance templates |
+| Commercial Tools | Estimation models, engagement economics calculators and value realization frameworks |
+| Industry Solutions | Domain-specific workflow patterns and industry reference solutions |
+
+Practice assets should be treated as governed engineering products with designated ownership, documentation, versioning, quality standards and lifecycle management.
+
+**Global Delivery**
+
+Global Delivery provides the scalable engineering capacity and specialized capabilities required to support client-embedded FDE Pods.
+
+The global delivery organization complements the FDE Pod by executing repeatable, specialized or capacity-intensive engineering activities without unnecessarily expanding the client-facing team.
+
+Typical global delivery capabilities include:
+
+- Application engineering.
+- AI and machine learning engineering.
+- Data engineering.
+- Cloud and platform engineering.
+- Enterprise integration engineering.
+- Quality engineering and automated testing.
+- Security engineering.
+- Site reliability engineering.
+- DevOps, MLOps and AgentOps.
+- Production operations and managed services.
+
+The FDE Pod retains responsibility for engagement-level solution coherence, client alignment and delivery outcomes, while Global Delivery provides engineering execution leverage.
+
+**Enterprise FDE Practice**
+
+The Enterprise FDE Practice provides the organizational capabilities, governance mechanisms and commercial foundations required to establish, operate and scale multiple FDE engagements.
+
+| Practice Capability | Primary Responsibility |
+|:---|:---|
+| Practice Strategy | Establish practice vision, market positioning, differentiation and growth objectives. |
+| Engineering Standards | Define architecture principles, reference patterns, engineering methodologies and quality standards. |
+| Talent Management | Develop competency frameworks, talent pipelines, workforce readiness and deployment capabilities. |
+| Delivery Governance | Govern engagement performance, delivery quality, dependencies, risks and escalations. |
+| Architecture Governance | Establish architectural guardrails, delegated decision rights and technical assurance mechanisms. |
+| Commercial Management | Govern revenue, delivery costs, margins, utilization and engagement economics. |
+| Practice Industrialization | Transform engagement learning into reusable practice assets and institutional capabilities. |
+| Ecosystem Management | Establish and manage technology partnerships and specialized engineering capabilities. |
+| Knowledge Management | Capture, validate and disseminate operational learning across engagements. |
+| Continuous Improvement | Improve engineering productivity, delivery methodologies, commercial performance and client outcomes. |
+
+The Enterprise FDE Practice enables decentralized engagement execution within a centrally governed operating framework.
+
+**Business Value and Commercial Sustainability**
+
+Business Value and Commercial Sustainability represent the ultimate objectives of the Services-Led FDE model.
+
+The practice must simultaneously deliver measurable outcomes for the client and maintain sustainable economics for the service provider.
+
+| Client Business Value | Service Provider Commercial Sustainability |
+|:---|:---|
+| Revenue growth | Services revenue growth |
+| Operational cost reduction | Sustainable engagement margins |
+| Improved productivity | Effective resource utilization |
+| Improved customer experience | Engineering productivity |
+| Reduced operational risk | Reduced delivery risk |
+| Faster business execution | Accelerated engagement delivery |
+| Sustainable technology adoption | Account expansion |
+| Enterprise transformation | Reusable intellectual property and practice scalability |
+
+An engagement should not be considered fully successful if it achieves client outcomes through commercially unsustainable delivery.
+
+Similarly, commercially profitable engagements that fail to create meaningful client value are unlikely to sustain long-term client relationships and account growth.
+
+#### Value Creation Mechanism
+
+The Services-Led FDE model creates a continuous value creation and practice industrialization flywheel.
+
+<p align="left">
+  <img src="images/service-led-fde-value-creation.png"
+       alt="Value Creation Mechanism"
+       width="75%">
+</p>
+<p align="left">
+  <em>Figure — Services-Led FDE Value Creation and Practice Industrialization</em>
+</p>
+
+The value creation mechanism consists of nine interconnected activities:
+
+1. **Identify High-Value Enterprise Business Problems:** Identify business transformation opportunities with significant operational impact, measurable outcomes and sufficient organizational sponsorship.
+
+2. **Immerse in Client Business and Technology Environment:** Embed the FDE team within the client environment to understand business processes, operational constraints, user needs, enterprise systems and existing technology capabilities.
+
+3. **Design and Engineer Enterprise Solutions:** Translate validated business problems into appropriate solution architectures and production-grade engineering capabilities.
+
+4. **Leverage Platform Partners, Practice Assets and Global Delivery:** Combine suitable technology capabilities, reusable intellectual property and scalable engineering resources to accelerate delivery and optimize engagement economics.
+
+5. **Deploy Production Capabilities and Drive Adoption:** Establish secure, reliable and operationally sustainable production capabilities while supporting business users and technology teams in adopting the transformed workflows.
+
+6. **Realize and Validate Measurable Business Outcomes:** Measure actual business improvements against agreed baselines, success criteria and value realization objectives.
+
+7. **Capture Engagement Learning and Reusable Patterns:** Identify recurring business problems, architectural decisions, engineering patterns, integration approaches, operational challenges and delivery lessons.
+
+8. **Industrialize Practice Assets and Engineering Capabilities:** Transform eligible engagement learning into governed, reusable and validated practice assets, subject to contractual, intellectual property and confidentiality requirements.
+
+9. **Accelerate Subsequent Engagements and Improve Economics:** Leverage institutional capabilities to reduce delivery effort, improve engineering quality, accelerate time to value, strengthen engagement margins and expand practice capacity.
+
+#### Primary Success Metrics
+
+| Dimension | Key Performance Indicators |
+|:---|:---|
+| Customer Value | Realized business benefits, business outcome attainment and operational KPI improvements |
+| Customer Adoption | Active workflow adoption, user adoption and sustained production usage |
+| Deployment Efficiency | Time to first value, time to production and delivery lead time |
+| Engineering Excellence | Production reliability, integration quality, change failure rate and engineering productivity |
+| Commercial Performance | Revenue growth, gross margin, engagement contribution and forecast accuracy |
+| Resource Efficiency | Billable utilization, deployment capacity utilization and resource allocation effectiveness |
+| Practice Industrialization | Practice asset adoption, verified reuse savings and reusable asset maturity |
+| Practice Scalability | Concurrent engagement capacity, deployment pod readiness and engagement repeatability |
+| Client Relationship | Client satisfaction, customer retention, account expansion and repeat engagements |
+| Talent Development | FDE competency attainment, deployment readiness and leadership pipeline maturity |
+| Governance Effectiveness | Risk resolution time, compliance adherence and architecture exception management |
+| Operational Sustainability | Cost per successful outcome, operational ownership and production support readiness |
+
+The Head of Delivery should evaluate these metrics collectively rather than optimizing individual measures in isolation.
+
+For example, maximizing billable utilization may reduce the capacity available for practice industrialization, while maximizing short-term engagement margins may compromise engineering quality and client outcomes.
+
+#### Leadership Challenge — Excessive Bespoke Engineering and Margin Erosion
+
+**Scenario**
+
+An enterprise FDE practice has successfully delivered multiple client engagements across different industries.
+
+However, each deployment pod independently designs and develops its own integration components, engineering frameworks, evaluation mechanisms and deployment infrastructure.
+
+Although individual engagements deliver business value, the practice experiences several systemic challenges:
+
+- Repeated development of similar engineering capabilities.
+- Increasing delivery effort and implementation costs.
+- Inconsistent engineering standards and solution quality.
+- Excessive dependency on senior engineering talent.
+- Limited ability to scale concurrent engagements.
+- Increasing maintenance and operational complexity.
+- Declining engagement margins.
+- Insufficient reusable intellectual property.
+- Slow onboarding of new deployment pods.
+- Reduced competitive differentiation.
+
+The practice is delivering individual client solutions successfully but is failing to transform engagement experience into scalable institutional capabilities.
+
+**Root Cause Analysis**
+
+| Root Cause | Practice-Level Impact |
+|:---|:---|
+| Engagement-centric optimization | Individual engagements succeed without improving overall practice capabilities. |
+| Absence of reusable architecture patterns | Teams repeatedly solve similar architectural problems. |
+| Lack of practice asset ownership | Reusable components remain undocumented, unsupported or difficult to discover. |
+| Excessive dependence on client-facing engineers | High-value engineering talent is consumed by repeatable implementation activities. |
+| Ineffective global delivery integration | Specialized and repeatable engineering activities remain concentrated within expensive deployment pods. |
+| Utilization-driven performance management | Engineers have insufficient time for innovation, knowledge sharing and asset development. |
+| Inconsistent engineering governance | Solution quality, security and operational practices vary across engagements. |
+| Weak commercial visibility | Delivery inefficiencies remain unidentified until engagement margins deteriorate. |
+
+**Solutioning Approach**
+
+Establish an integrated practice industrialization and scalable delivery framework that connects deployment pods, platform partners, practice assets, global delivery and enterprise practice governance.
+
+| Stage | Leadership Intervention |
+|:---|:---|
+| Portfolio Assessment | Analyze existing engagements to identify repeated engineering activities, common architectural patterns and recurring delivery challenges. |
+| Capability Decomposition | Separate client-specific engineering requirements from reusable and standardized engineering capabilities. |
+| Architecture Standardization | Establish reference architectures, approved integration patterns and enterprise engineering guardrails. |
+| Practice Asset Development | Convert eligible reusable components and engineering patterns into validated, documented and versioned practice assets. |
+| Global Delivery Integration | Transfer suitable repeatable and specialized engineering activities to scalable global delivery teams while retaining engagement accountability. |
+| Asset Governance | Assign asset ownership, establish certification standards and implement versioning, support and retirement policies. |
+| Commercial Optimization | Quantify verified reuse savings, engineering productivity improvements and engagement cost reductions. |
+| Talent Enablement | Train deployment pods and global delivery teams to adopt standardized engineering capabilities. |
+| Continuous Improvement | Capture production feedback, delivery telemetry and operational learning to improve practice assets and methodologies. |
+| Practice Scaling | Replicate validated delivery capabilities across additional engagements, accounts and industry portfolios. |
+
+#### Practice Industrialization Architecture
+
+<p align="left">
+  <img src="images/service-led-fde-practice-industrialization.png"
+       alt="Practice Industrialization Architecture"
+       width="100%">
+</p>
+<p align="left">
+  <em>Figure — Services-Led FDE Practice Industrialization Architecture — transforming engagement learning into governed and reusable institutional capabilities</em>
+</p>
+
+The industrialization process should distinguish between customer-owned intellectual property, service provider-owned intellectual property and independently developed reusable capabilities.
+
+No client-derived asset should be reused without appropriate contractual rights, confidentiality review, security assessment and legal authorization.
+
+#### Best Practices
+
+- Start with the client business problem rather than a predetermined technology platform.
+- Organize delivery around small, cross-functional and accountable FDE Pods.
+- Establish explicit ownership of business outcomes, engineering delivery and operational adoption.
+- Select technology capabilities based on architectural fitness, business requirements and commercial considerations.
+- Maintain technology neutrality wherever business and architectural requirements permit.
+- Preserve client-facing FDE capacity for high-value discovery, architecture, engineering and stakeholder collaboration.
+- Leverage global delivery capabilities for repeatable, specialized and scalable engineering activities.
+- Maintain clear accountability boundaries between FDE Pods and global delivery teams.
+- Establish reusable architecture patterns, engineering frameworks and deployment accelerators.
+- Treat practice assets as governed products with designated owners and lifecycle management.
+- Implement risk-proportionate governance and bounded engineering autonomy.
+- Establish production readiness and operational ownership before scaling deployments.
+- Measure client business outcomes against agreed baselines and success criteria.
+- Maintain continuous visibility into engagement revenue, delivery costs, margins and resource utilization.
+- Allocate explicit investment capacity for practice industrialization, innovation and talent development.
+- Capture validated engagement learning and continuously strengthen institutional capabilities.
+- Protect customer intellectual property, confidential information and enterprise data.
+- Scale the practice based on demonstrated delivery repeatability, qualified demand and sustainable commercial economics.
+- Balance client value, engineering excellence, commercial performance and practice scalability.
+
+#### Leadership Principle
+
+> Every successful client engagement should not only create measurable business value but also strengthen the institutional capabilities, engineering excellence and commercial sustainability of the enterprise FDE practice.
 
 ### 3.6 The critical distinction for global IT services
 
