@@ -1088,12 +1088,40 @@ The engagement lifecycle progressively generates evidence to address each uncert
 | 04 — Experiment | Build thin vertical slices and evaluate with real users and data. | G3 — Evidence-based investment decision |
 | 05 — Engineer & harden | Integrate enterprise systems and establish production controls. | G4 — Production readiness |
 | 06 — Deploy & adopt | Release progressively, train users and monitor operational behavior. | G5 — Operational acceptance |
-| 07 — Realize & scale | Measure benefits, replicate successful capabilities and expand adoption. | G6 — Scale or optimize decision |
+| 07 — Realize & scale | Validate realized benefits, assess scalability and expand adoption following approval. | G6 — Scale, optimize or stop decision |
 | 08 — Transfer & industrialize | Transfer ownership and extract reusable, legally permitted assets. | G7 — Engagement exit or renewal |
 
 **Continuous throughout:** Client collaboration, engineering feedback, financial tracking, risk management, governance and learning capture.
 
 The gates represent investment and risk decisions, not a mandatory waterfall methodology. Multiple activities can proceed concurrently when dependencies and controls permit.
+
+#### Relationship with the Seven-Stage Architectural Framework
+
+The eight-phase Enterprise FDE Delivery Lifecycle and the Unified Seven-Stage Architectural Framework represent complementary views operating at different levels of abstraction.
+
+The seven-stage architectural framework describes how FDE creates business value, institutionalizes engagement learning and strengthens the underlying product, technology platform or enterprise practice.
+
+The eight-phase delivery lifecycle describes how an individual FDE engagement is qualified, discovered, architected, engineered, deployed, governed and transitioned.
+
+| Architectural Mental Model Stage | Supporting Delivery Lifecycle Phases |
+|:---|:---|
+| Business Opportunity | Qualify |
+| Client Immersion | Immerse & Discover |
+| Enterprise Engineering | Frame & Architect; Experiment; Engineer & Harden |
+| Production Deployment | Engineer & Harden; Deploy & Adopt |
+| Business Outcomes | Deploy & Adopt; Realize & Scale |
+| Practice Industrialization | Transfer & Industrialize, supported by continuous learning capture |
+| Practice Evolution | Cumulative institutional outcome beyond the individual engagement lifecycle |
+
+The delivery lifecycle is evidence-driven and iterative rather than a mandatory sequential waterfall methodology.
+
+Engineering activities may proceed concurrently or revisit earlier phases when business requirements, architectural constraints, experimentation results, production telemetry or operational feedback require refinement.
+
+Governance gates represent evidence-based investment, risk and authorization decisions rather than rigid phase boundaries.
+
+Practice Evolution represents the cumulative institutional improvement achieved through successful engagements, continuous learning and practice industrialization. It is not an additional engagement delivery phase.
+
+> **Leadership Principle:** Govern the progression of investment and risk without unnecessarily constraining iterative engineering execution.
 
 ### 5.3 Leadership responsibilities at each gate
 
