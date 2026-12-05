@@ -501,7 +501,11 @@ Avoid committing to unrestricted fixed-price delivery when the problem, solution
 
 ### 7.3 Commercial architecture
 
-![Commercial architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/commercial-architecture.png)
+<p align="left">
+  <img src="images/commercial-architecture.png"
+       alt="Commercial architecture"
+       width="60%">
+</p>
 
 ### 7.4 FDE engagement economics — Worked model
 
@@ -529,7 +533,11 @@ The following illustrative monthly engagement model is denominated in USD. Repla
 
 For formulas containing a rate or margin, use the corresponding decimal fraction (e.g., 30% = 0.30). If net revenue is zero, the margin is not defined.
 
-![Revenue Cost Contribution Flow](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/revenue-cost-contribution-flow.png)
+<p align="left">
+  <img src="images/revenue-cost-contribution-flow.png"
+       alt="Revenue Cost Contribution Flow"
+       width="50%">
+</p>
 
 > This is an illustrative contribution model before unallocated corporate overhead, taxes and other indirect costs. Actual gross margin definitions vary by organization.
 
@@ -640,7 +648,11 @@ A conventional delivery organization may complete many successful projects witho
 
 An FDE practice should deliberately accumulate and compound organizational knowledge.
 
-![FDE Flywheel](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/fde-practice-flywheel.png)
+<p align="left">
+  <img src="images/fde-practice-flywheel.png"
+       alt="FDE Flywheel"
+       width="75%">
+</p>
 
 *Engagement experience becomes practice-level capability, improving subsequent delivery speed, quality and economics.*
 
@@ -826,7 +838,11 @@ An FDE-oriented response first identifies where engineering intervention can imp
 
 ### 11.3 Enterprise solution architecture
 
-![Enterprise solution architecture](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/claims-intelligence-logical-architecture.png)
+<p align="left">
+  <img src="images/claims-intelligence-logical-architecture.png"
+       alt="Enterprise solution architecture"
+       width="75%">
+</p>
 
 *Illustrative logical solution architecture with human authority retained for consequential claims decisions.*
 
