@@ -33,14 +33,14 @@ Forward Deployed Engineering — Practice & Delivery Model
 ## Table of Contents
 
 - [1. Enterprise FDE Leadership Mind Map](#1-enterprise-fde-leadership-mind-map)
-- [2. Knowledge Area 1 — The FDE Paradigm Shift](#2-knowledge-area-1--the-fde-paradigm-shift)
-- [3. Knowledge Area 2 — The Three Archetypes of FDE](#3-knowledge-area-2--the-three-archetypes-of-fde)
-- [4. Knowledge Area 3 — Enterprise FDE Practice Operating Model](#4-knowledge-area-3--enterprise-fde-practice-operating-model)
-- [5. Knowledge Area 4 — FDE Engagement and Delivery Lifecycle](#5-knowledge-area-4--fde-engagement-and-delivery-lifecycle)
-- [6. Knowledge Area 5 — FDE Deployment Pods and Workforce Architecture](#6-knowledge-area-5--fde-deployment-pods-and-workforce-architecture)
-- [7. Knowledge Area 6 — FDE Commercial Architecture and Engagement Economics](#7-knowledge-area-6--fde-commercial-architecture-and-engagement-economics)
-- [8. Knowledge Area 7 — FDE Delivery Governance and Enterprise Control Architecture](#8-knowledge-area-7--fde-delivery-governance-and-enterprise-control-architecture)
-- [9. Knowledge Area 8 — Practice Industrialization and the FDE Flywheel](#9-knowledge-area-8--practice-industrialization-and-the-fde-flywheel)
+- [2. Knowledge Area 1 — The FDE Paradigm Shift](#2-the-fde-paradigm-shift)
+- [3. Knowledge Area 2 — The Three Archetypes of FDE](#3-the-three-archetypes-of-fde)
+- [4. Knowledge Area 3 — Enterprise FDE Practice Operating Model](#4-enterprise-fde-practice-operating-model)
+- [5. Knowledge Area 4 — FDE Engagement and Delivery Lifecycle](#5-fde-engagement-and-delivery-lifecycle)
+- [6. Knowledge Area 5 — FDE Deployment Pods and Workforce Architecture](#6-fde-deployment-pods-and-workforce-architecture)
+- [7. Knowledge Area 6 — FDE Commercial Architecture and Engagement Economics](#7-fde-commercial-architecture-and-engagement-economics)
+- [8. Knowledge Area 7 — FDE Delivery Governance and Enterprise Control Architecture](#8-fde-delivery-governance-and-enterprise-control-architecture)
+- [9. Knowledge Area 8 — Practice Industrialization and the FDE Flywheel](#9-practice-industrialization-and-the-fde-flywheel)
 - [10. Head of Delivery — FDE Performance Measurement Framework](#10-head-of-delivery--fde-performance-measurement-framework)
 - [11. Integrated Enterprise Case Study](#11-integrated-enterprise-case-study)
 - [12. Establishing an FDE Practice — First 90-Day Leadership Plan](#12-establishing-an-fde-practice--first-90-day-leadership-plan)
@@ -70,7 +70,7 @@ Your role is to balance these competing objectives.
 
 ---
 
-## 2. Knowledge Area 1 — The FDE Paradigm Shift
+## 2. The FDE Paradigm Shift
 
 ### 2.1 Fundamental mental model
 
@@ -160,7 +160,7 @@ An engagement should demonstrate most or all of the following characteristics be
 
 ---
 
-## 3. Knowledge Area 2 — The Three Archetypes of FDE
+## 3. The Three Archetypes of FDE
 
 ### 3.1 Mental model
 
@@ -770,11 +770,11 @@ Understanding these architectural differences enables enterprise leaders to desi
 
 The fundamental distinction lies in how each FDE archetype converts customer engagement experience into institutional capabilities that strengthen subsequent deployments.
 
-- **Product-Led FDE:** Institutionalizes customer learning through product evolution.
-- **Technology-Platform-Led FDE:** Institutionalizes deployment learning through platform evolution.
-- **Services-Led FDE:** Institutionalizes engagement learning through practice evolution.
+- **Product-Led FDE:** Distinguish customer business value from the product organization's commercial outcomes, such as revenue growth and retention.
+- **Technology-Platform-Led FDE:** Distinguish customer business value from platform consumption and provider growth.
+- **Services-Led FDE:** Make the feedback relationship between the Enterprise FDE Practice, Practice Assets and FDE Pod explicit.
 
-#### Comparative Reference Architecture
+#### Unified Seven-Stage Architectural Framework
 
 <p align="left">
   <img src="images/fde-comparative-reference-architecture.png"
@@ -946,7 +946,7 @@ The ultimate objective is to establish an enterprise FDE practice that consisten
 
 ---
 
-## 4. Knowledge Area 3 — Enterprise FDE Practice Operating Model
+## 4. Enterprise FDE Practice Operating Model
 
 ### 4.1 Mental model — Three interconnected engines
 
@@ -1019,7 +1019,7 @@ The **Architecture North Star, Architecture Envelope and Architecture Contracts*
 
 ---
 
-## 5. Knowledge Area 4 — FDE Engagement and Delivery Lifecycle
+## 5. FDE Engagement and Delivery Lifecycle
 
 ### 5.1 Mental model — Discovery-to-value rather than requirements-to-release
 
@@ -1130,7 +1130,7 @@ As Head of Delivery, your role is not to agree automatically to six more experim
 
 ---
 
-## 6. Knowledge Area 5 — FDE Deployment Pods and Workforce Architecture
+## 6. FDE Deployment Pods and Workforce Architecture
 
 ### 6.1 Mental model — The smallest autonomous unit of value delivery
 
@@ -1197,7 +1197,7 @@ For example, the four experienced deployment leads could initially own four comp
 
 ---
 
-## 7. Knowledge Area 6 — FDE Commercial Architecture and Engagement Economics
+## 7. FDE Commercial Architecture and Engagement Economics
 
 This is one of the most important knowledge areas for a Head of Delivery in a global services company.
 
@@ -1306,7 +1306,7 @@ These savings are hypothetical and would require validation against client commi
 
 ---
 
-## 8. Knowledge Area 7 — FDE Delivery Governance and Enterprise Control Architecture
+## 8. FDE Delivery Governance and Enterprise Control Architecture
 
 ### 8.1 Mental model — Bounded autonomy
 
@@ -1374,7 +1374,7 @@ If mandatory controls cannot be satisfied, production deployment should not proc
 
 ---
 
-## 9. Knowledge Area 8 — Practice Industrialization and the FDE Flywheel
+## 9. Practice Industrialization and the FDE Flywheel
 
 ### 9.1 Mental model — Deliver once, learn continuously, scale repeatedly
 
