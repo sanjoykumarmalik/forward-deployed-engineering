@@ -25,7 +25,6 @@ Forward Deployed Engineering — Practice & Delivery Model
 | Target audience | Head of Delivery, FDE Practice Head and enterprise engineering leaders |
 | Prerequisite | [Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model](../day-01/) |
 | Primary objective | Define a differentiated, commercially sustainable Services-Led FDE practice strategy and the institutional capabilities required to execute it. |
-| Leadership deliverable | FDE Practice Strategy and Capability Architecture Blueprint |
 
 **Today's key question:** Where should our FDE practice compete, how will it win, and which capabilities and investments will enable it to deliver measurable enterprise outcomes repeatedly and profitably?
 
