@@ -1955,7 +1955,7 @@ Internalize these ten mental models.
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | NA |
 | Current Module | Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model |
-| Next Module | Day 02 — FDE practice strategy, positioning & capability architecture (Coming Soon) |
+| Next Module | [Day 02 — FDE practice strategy, positioning & capability architecture](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-02) |
 
 ## Community Engagement
 
