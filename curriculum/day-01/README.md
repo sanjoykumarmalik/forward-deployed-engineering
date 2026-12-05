@@ -1950,7 +1950,7 @@ Internalize these ten mental models.
 ## Continue Your Learning Journey
 
 | Navigation | Learning Module |
-|---|---|
+|:---|:---|
 | Masterclass Home | [Forward Deployed Engineering](https://github.com/sanjoykumarmalik/forward-deployed-engineering) |
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | NA |
