@@ -54,7 +54,11 @@ Forward Deployed Engineering — Practice & Delivery Model
 
 ## 1. Enterprise FDE Leadership Mind Map
 
-![Enterprise FDE Leadership Mind Map](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/enterprise-fde-leadership-mind-map.png)
+<p align="left">
+  <img src="images/enterprise-fde-leadership-mind-map.png"
+       alt="Enterprise FDE Leadership Mind Map"
+       width="60%">
+</p>
 
 *Eight interconnected leadership domains of an enterprise FDE practice.*
 
@@ -82,11 +86,19 @@ The distinction is not that conventional engineering cannot produce outcomes. It
 
 #### Traditional project-centric delivery
 
-![Enterprise FDE Leadership Mind Map](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/client-delivery-flowchart.png)
+<p align="left">
+  <img src="images/client-delivery-flowchart.png"
+       alt="Traditional project-centric delivery"
+       width="55%">
+</p>
 
 #### FDE outcome-centric delivery
 
-![Enterprise FDE Leadership Mind Map](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/business-outcome-feedback-loop.png)
+<p align="left">
+  <img src="images/business-outcome-feedback-loop.png"
+       alt="FDE outcome-centric delivery"
+       width="55%">
+</p>
 
 ### 2.2 Traditional delivery vs. FDE delivery
 
