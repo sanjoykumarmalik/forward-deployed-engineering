@@ -144,7 +144,7 @@ This is the authoritative publication index. Select the learning link for any pu
 
 ## How to Use This Masterclass
 
-1. Begin with Day 1 once it is published to establish your executive leadership baseline.
+1. Begin with [Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model](curriculum/day-01/) to establish your executive leadership baseline.
 2. Follow the daily modules in sequence, or focus on a phase relevant to your leadership challenge.
 3. Apply the mental models, architectures and exercises to a real or representative enterprise engagement.
 4. Build a portfolio of leadership artifacts: practice strategy, operating model, delivery architecture, commercial model, assurance framework and scaling roadmap.
