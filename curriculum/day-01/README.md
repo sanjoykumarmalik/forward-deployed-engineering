@@ -30,6 +30,43 @@ Forward Deployed Engineering — Practice & Delivery Model
 
 **Today's key question:** How do I build a commercially sustainable engineering organization that embeds itself in client environments, solves high-value problems, delivers governed production capabilities and scales the resulting knowledge across multiple accounts?
 
+## Learning Outcomes
+
+After completing Day 01, you should be able to:
+
+- Distinguish Forward Deployed Engineering from conventional technology services delivery models.
+- Explain the three FDE archetypes and their architectural, operational and commercial differences.
+- Design an enterprise FDE practice operating model.
+- Establish cross-functional FDE deployment pods and scalable workforce capabilities.
+- Govern the end-to-end FDE engagement lifecycle.
+- Evaluate engagement economics and commercial sustainability.
+- Establish bounded engineering autonomy and risk-proportionate governance.
+- Transform engagement learning into reusable institutional capabilities.
+- Define an executive FDE performance measurement framework.
+- Develop an actionable first 90-day practice establishment roadmap.
+
+## Scope and Applicability
+
+This masterclass presents vendor-neutral conceptual and practical frameworks for establishing, governing, operating and scaling enterprise Forward Deployed Engineering (FDE) practices.
+
+The mental models, FDE archetypes, architectural frameworks, reference architectures, operating models, delivery methodologies and governance mechanisms are designed to support leadership decision-making across global technology consulting and engineering services organizations.
+
+While the masterclass covers all three FDE archetypes — Product-Led, Technology-Platform-Led and Services-Led — its primary emphasis is on the Services-Led FDE practice and delivery model.
+
+The frameworks presented should be adapted to the organization's:
+
+- Business strategy and commercial objectives.
+- Organizational structure and operating model.
+- Client business and technology environments.
+- Engineering capabilities and delivery maturity.
+- Technology ecosystem and strategic partnerships.
+- Contractual, security and regulatory obligations.
+- Talent availability and investment capacity.
+
+The proposed frameworks and architectural models are reference models intended to guide practical implementation rather than prescribe universally applicable industry standards.
+
+Illustrative financial figures, staffing models, performance targets, assessment thresholds and enterprise scenarios are provided for learning and leadership decision-making purposes and should not be interpreted as established industry benchmarks.
+
 ## Table of Contents
 
 - [1. Enterprise FDE Leadership Mind Map](#1-enterprise-fde-leadership-mind-map)
