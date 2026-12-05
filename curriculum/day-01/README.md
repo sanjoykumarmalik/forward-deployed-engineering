@@ -1435,7 +1435,7 @@ An FDE practice should deliberately accumulate and compound organizational knowl
 
 ### 9.2 Industrialization architecture
 
-![Industrialization architecturel](https://raw.githubusercontent.com/sanjoykumarmalik/forward-deployed-engineering/refs/heads/main/curriculum/day-01/images/practice-asset-factory-flow.png)
+![Practice Industrialization Architecture](./images/practice-asset-factory-flow.png)
 
 ### 9.3 Asset maturity framework
 
