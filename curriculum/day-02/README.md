@@ -962,7 +962,7 @@ Record an action for each capability where your current evidence does not suppor
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 01 — Executive Mastery Checkpoint & FDE Delivery Mental Model](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) |
 | Current Module | Day 02 — FDE practice strategy, positioning & capability architecture |
-| Next Module | Day 03 — FDE Operating Model, Organizational Design & Global Delivery Architecture (Coming Soon) |
+| Next Module | [Day 03 — FDE Operating Model, Organizational Design & Global Delivery Architecture](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-03) |
 
 ---
 
