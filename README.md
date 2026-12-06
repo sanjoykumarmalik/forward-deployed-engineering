@@ -24,7 +24,7 @@ For Practice Heads, Heads of Delivery and Technology Leaders
 
 ## Publication Progress
 
-![Publication Progress](https://img.shields.io/badge/Published-2_of_21-2b5cff?style=for-the-badge)
+![Publication Progress](https://img.shields.io/badge/Published-3_of_21-2b5cff?style=for-the-badge)
 
 The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
 
@@ -71,7 +71,7 @@ This is the authoritative publication index. Select the learning link for any pu
 |:---|:---|:---|:---|
 | 01 | Executive Mastery Checkpoint & FDE Delivery Mental Model | 🟢 Published | [![Start Day 01](https://img.shields.io/badge/Start_Day_01-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-01) |
 | 02 | FDE practice strategy, positioning & capability architecture | 🟢 Published | [![Start Day 02](https://img.shields.io/badge/Start_Day_02-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-02) |
-| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | Upcoming | Coming soon |
+| 03 | FDE Operating Model, Organizational Design & Global Delivery Architecture | 🟢 Published | [![Start Day 03](https://img.shields.io/badge/Start_Day_03-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-03) |
 
 ### Phase 02 — Customer-to-Production Delivery & Assurance
 
