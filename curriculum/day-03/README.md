@@ -261,7 +261,7 @@ An account wants to establish its own AI integration standards and retain all as
 Use the roles defined in Day 01, Section 4.3. The following example assigns operating responsibilities without requiring ten separate job titles.
 
 <p align="left">
-  <img src="images/section-5-1-image.png"
+  <img src="images/section-5-1.png"
        alt="Canonical organizational responsibilities"
        width="100%"/>
 </p>
