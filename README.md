@@ -24,7 +24,7 @@ For Practice Heads, Heads of Delivery and Technology Leaders
 
 ## Publication Progress
 
-![Publication Progress](https://img.shields.io/badge/Published-4_of_21-2b5cff?style=for-the-badge)
+![Publication Progress](https://img.shields.io/badge/Published-5_of_21-2b5cff?style=for-the-badge)
 
 The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
 
