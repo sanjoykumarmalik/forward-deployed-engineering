@@ -1185,7 +1185,7 @@ The ultimate leadership competency is the ability to make rapid, reliable and co
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 04 — FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture](../day-04/) |
 | Current Module | Day 05 — FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture |
-| Next Module | Day 06 — FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture (Coming Soon) |
+| Next Module | [Day 06 — FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture](../day-06) |
 
 ---
 
