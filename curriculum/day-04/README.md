@@ -1161,7 +1161,7 @@ The ultimate leadership capability is not merely the ability to deliver a succes
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 03 — FDE Operating Model, Organizational Design & Global Delivery Architecture](../day-03/) |
 | Current Module | Day 04 — FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture |
-| Next Module | Day 05 — FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture (Coming Soon) |
+| Next Module | [Day 05 — FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture](../day-05/) |
 
 ---
 
