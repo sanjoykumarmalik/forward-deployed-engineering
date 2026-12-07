@@ -24,7 +24,7 @@ For Practice Heads, Heads of Delivery and Technology Leaders
 
 ## Publication Progress
 
-![Publication Progress](https://img.shields.io/badge/Published-5_of_21-2b5cff?style=for-the-badge)
+![Publication Progress](https://img.shields.io/badge/Published-6_of_21-2b5cff?style=for-the-badge)
 
 The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
 
@@ -79,7 +79,7 @@ This is the authoritative publication index. Select the learning link for any pu
 |:---|:---|:---|:---|
 | 04 | FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture | 🟢 Published | [![Start Day 04](https://img.shields.io/badge/Start_Day_04-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-04) |
 | 05 | FDE Engineering Methodology, AI-Native SDLC & Rapid Production Engineering Architecture | 🟢 Published | [![Start Day 05](https://img.shields.io/badge/Start_Day_05-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-05) |
-| 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | Upcoming | Coming soon |
+| 06 | FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture | 🟢 Published | [![Start Day 06](https://img.shields.io/badge/Start_Day_06-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-06) |
 | 07 | FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture | Upcoming | Coming soon |
 
 ### Phase 03 — Commercial Excellence & Practice Industrialization
