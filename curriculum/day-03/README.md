@@ -1112,7 +1112,7 @@ By operationalizing the Demand Engine, Deployment Engine and Industrialization E
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 02 — FDE Practice Strategy, Positioning & Capability Architecture](../day-02/) |
 | Current Module | Day 03 — FDE Operating Model, Organizational Design & Global Delivery Architecture |
-| Next Module | Day 04 — FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture (Coming Soon) |
+| Next Module | [Day 04 — FDE Customer Engagement Lifecycle, Value Discovery & Opportunity-to-Production Delivery Architecture](../day-04/) |
 
 ---
 
