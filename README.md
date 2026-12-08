@@ -24,7 +24,7 @@ For Practice Heads, Heads of Delivery and Technology Leaders
 
 ## Publication Progress
 
-![Publication Progress](https://img.shields.io/badge/Published-10_of_21-2b5cff?style=for-the-badge)
+![Publication Progress](https://img.shields.io/badge/Published-12_of_21-2b5cff?style=for-the-badge)
 
 The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
 
@@ -89,8 +89,8 @@ This is the authoritative publication index. Select the learning link for any pu
 | 08 | FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization | 🟢 Published | [![Start Day 08](https://img.shields.io/badge/Start_Day_08-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-08) |
 | 09 | FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development | 🟢 Published | [![Start Day 09](https://img.shields.io/badge/Start_Day_09-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-09) |
 | 10 | FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture | 🟢 Published | [![Start Day 10](https://img.shields.io/badge/Start_Day_10-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-10) |
-| 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | Upcoming | Coming soon |
-| 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | Upcoming | Coming soon |
+| 11 | FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower | 🟢 Published | [![Start Day 11](https://img.shields.io/badge/Start_Day_11-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-11) |
+| 12 | FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership | 🟢 Published | [![Start Day 12](https://img.shields.io/badge/Start_Day_12-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-12) |
 
 ### Phase 04 — Strategic Consulting, Pursuits & Transformation
 
