@@ -1113,7 +1113,7 @@ The ultimate leadership capability is not merely securing approval for a product
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 06 — FDE Production Operations, Reliability Engineering & Enterprise XOps Architecture](../day-06/) |
 | Current Module | Day 07 — FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture |
-| Next Module | Day 08 — FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization (Coming Soon) |
+| Next Module | [Day 08 — FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization](../day-08/) |
 
 ---
 ## Community Engagement
