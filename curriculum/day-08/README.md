@@ -1129,7 +1129,7 @@ The ultimate leadership capability is to design a Services-Led FDE practice that
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 07 — FDE Governance, Risk Management, Security, Responsible AI & Enterprise Assurance Architecture](../day-07/) |
 | Current Module | Day 08 — FDE Commercial Architecture, Engagement Economics, Pricing Models, Profitability & Business Value Realization |
-| Next Module | Day 09 — FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development (Coming Soon) |
+| Next Module | [Day 09 — FDE Talent Architecture, Competency Framework, Workforce Transformation & Practice Capability Development](../day-09/) |
 
 ---
 
