@@ -1198,7 +1198,7 @@ The ultimate objective is to build an enterprise FDE practice that delivers pred
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 10 — FDE Practice Industrialization, Reusable IP, Accelerators, Platform Engineering & Enterprise Scaling Architecture](../day-10/) |
 | Current Module | Day 11 — FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower |
-| Next Module | Day 12 — FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership (Coming Soon) |
+| Next Module | [Day 12 — FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership](../day-12/) |
 
 ---
 ## Community Engagement
