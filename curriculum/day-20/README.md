@@ -89,25 +89,11 @@ The canonical $20M steady-state annual services revenue mandate, 30% gross margi
 
 ## 1. Enterprise FDE Transformation Leadership Mind Map
 
-```mermaid
-flowchart TD
-    T[Enterprise Services-Led FDE transformation] --> S[Strategy and mandate]
-    T --> O[Operating model and decision rights]
-    T --> C[Capability and workforce readiness]
-    T --> F[Commercial and investment discipline]
-    T --> A[Organizational change and adoption]
-    T --> E[Engineering and assurance]
-    T --> I[Industrialization and global scaling]
-    T --> P[Portfolio evidence and executive decisions]
-    S --> R[Evidence-led strategic roadmap]
-    O --> R
-    C --> R
-    F --> R
-    A --> R
-    E --> R
-    I --> R
-    P --> R
-```
+<p align="left">
+  <img src="images/section-1-image.png"
+       alt="Enterprise FDE Transformation Leadership Mind Map"
+       width="100%"/>
+</p>
 
 *Figure — Leadership concerns for establishing the practice. These are transformation workstreams, not new canonical engines or capability IDs.*
 
@@ -175,30 +161,11 @@ Do not reorganize before diagnosing demand and constraints. Do not expand commit
 
 ## 3. Enterprise FDE Transformation Reference Architecture
 
-```mermaid
-flowchart TD
-    S[Enterprise sponsor and authorized leadership] --> M[Day 12 strategy and investment decisions]
-    M --> T[Day 03 federated TOM]
-    T --> D[Demand Engine DEM-01 to DEM-04]
-    T --> P[Deployment Engine DEP-01 to DEP-07]
-    T --> I[Industrialization Engine IND-01 to IND-04]
-    D -->|Qualified and authorized work| P
-    P -->|Permitted field learning| I
-    I -->|Supported assets and enablement| P
-    I -->|Evidence of repeatable capability| D
-    E[Existing shared practice capabilities and enterprise functions] --> D
-    E --> P
-    E --> I
-    P --> C[Client outcomes and ownership]
-    D --> V[Existing Executive Control Tower]
-    P --> V
-    I --> V
-    C -->|Permitted evidence| V
-    E --> V
-    V --> M
-    O[Organizational change and workforce enablement] --> T
-    V --> O
-```
+<p align="left">
+  <img src="images/section-3-image.png"
+       alt="Enterprise FDE Transformation Reference Architecture"
+       width="100%"/>
+</p>
 
 *Figure — Provider transformation view of the existing architecture. Change leadership coordinates implementation across the three engines and shared capabilities. It is not a fourth engine, parallel TOM or additional control plane.*
 
@@ -342,19 +309,11 @@ Staffing depends on scope, risk, geography and shared service availability. The 
 
 ### 7.3 Establish before scaling
 
-```mermaid
-flowchart TD
-    A[Approved strategy and scoped practice charter] --> B[Confirm target offerings and readiness]
-    B --> C[Assign existing TOM responsibilities]
-    C --> D[Fund essential shared services and eligible pilot capacity]
-    D --> E[Qualify and authorize individual engagements through G0]
-    E --> F[Execute existing lifecycle with engineering and assurance]
-    F --> G[Review evidence in existing Executive Control Tower]
-    G --> H{Authorized investment disposition}
-    H -->|Continue or expand conditionally| B
-    H -->|Correct or defer| D
-    H -->|Stop| I[Manage contractual and operational transition]
-```
+<p align="left">
+  <img src="images/section-7-3-image.png"
+       alt="Establish before scaling"
+       width="100%"/>
+</p>
 
 *Figure — Establishment dependency view, not a replacement for the eight-phase engagement lifecycle.*
 
@@ -449,23 +408,11 @@ For each package resolve one accountable owner according to the existing decisio
 
 ### 10.2 Manage dependencies as executable commitments
 
-```mermaid
-flowchart TD
-    A[Provider mandate and funded scope] --> B[Operating responsibilities and interfaces]
-    A --> C[Offering focus and qualified demand]
-    B --> D[Eligible workforce and shared capacity]
-    B --> E[Engineering and independent assurance readiness]
-    C --> F[Commercially feasible G0 scope]
-    D --> F
-    E --> F
-    F --> G[Authorized iterative engagement execution]
-    G --> H[Client and provider evidence]
-    H --> I[Investment review and conditional expansion]
-    H --> J[Rights-cleared industrialization]
-    J --> I
-    K[Change impact, coaching and adoption evidence] --> D
-    K --> H
-```
+<p align="left">
+  <img src="images/section-10-2-image.png"
+       alt="Manage dependencies as executable commitments"
+       width="100%"/>
+</p>
 
 Every dependency has an owner, need-by date, evidence condition, impact if late and alternative. Distinguish a blocked commitment from an unvalidated assumption. If a decision is delayed, update downstream staffing, revenue recognition, risk and client obligations instead of changing only the schedule.
 
@@ -490,18 +437,11 @@ These are candidate transitions, not automatic role equivalences or new canonica
 
 ### 11.2 Evidence-led migration pipeline
 
-```mermaid
-flowchart TD
-    A[Offering demand and role-period requirements] --> B[Day 09 competency assessment]
-    B --> C{Readiness for defined scope}
-    C -->|Available| D[Check eligibility and allocation]
-    C -->|Conditional or Gap| E[Learning, supervised practice or sourcing]
-    C -->|Not required| F[Defer or retain alternative role]
-    E --> B
-    D --> G[Authorized pod charter and relevant engagement decision]
-    G --> H[Observed delivery evidence and coaching]
-    H --> B
-```
+<p align="left">
+  <img src="images/section-11-2-image.png"
+       alt="Evidence-led migration pipeline"
+       width="100%"/>
+</p>
 
 *Figure — Workforce transition applies existing readiness and authority checks; no new authorization levels are introduced.*
 
@@ -556,19 +496,11 @@ These activities may overlap. The sponsor coalition is not a new decision author
 
 ### 12.4 Engineering and organizational change are concurrent
 
-```mermaid
-flowchart TD
-    A[Provider transformation charter] --> B[Engineering and operating model changes]
-    A --> C[People, process and incentive changes]
-    B --> D[Supported capabilities and controls]
-    C --> E[Validated workforce and adoption readiness]
-    D --> F[Authorized initial operation]
-    E --> F
-    F --> G[Observed quality, adoption and economic evidence]
-    G --> H[Existing governance and investment review]
-    H --> B
-    H --> C
-```
+<p align="left">
+  <img src="images/section-12-4-image.png"
+       alt="Engineering and organizational change are concurrent"
+       width="100%"/>
+</p>
 
 For client engagements continue to use the Day 16 change workstream within G0–G7 and preserve separate client release authority. Provider change completion is not client operational acceptance.
 
@@ -776,24 +708,11 @@ Reuse Day 12's Build, Leverage, Buy, Borrow, Partner and Defer options. Record f
 
 ### 18.1 Extend the existing Control Tower
 
-```mermaid
-flowchart TD
-    A[CRM, account and engagement records] --> F[Existing evidence integration and metric contracts]
-    B[Finance, workforce and investment records] --> F
-    C[Engineering, evaluation and XOps evidence] --> F
-    D[CoE, asset and service adoption evidence] --> F
-    E[Permitted client benefit and change evidence] --> F
-    F --> G[Existing Executive Control Tower]
-    G --> H[Transformation roadmap and dependency view]
-    G --> I[Existing six-dimensional performance view]
-    H --> J[Existing authorized governance forums]
-    I --> J
-    J --> K[Decision and intervention records]
-    K --> A
-    K --> B
-    K --> C
-    K --> D
-```
+<p align="left">
+  <img src="images/section-18-1-image.png"
+       alt="Extend the existing Control Tower"
+       width="100%"/>
+</p>
 
 *Figure — New transformation views reuse the existing Executive Control Tower and authoritative systems. They do not establish another tower or a centralized repository of unrestricted client data.*
 
@@ -889,15 +808,11 @@ Preserve the original three periods from Days 01–03 and 12. Day 20 adds organi
 | Q3 | Selective account and industry expansion | Qualify separate opportunities, develop leadership and adapt proven capability | Feasible capacity, client authorization, verified economics and outcomes |
 | Q4 | Sustainable scale and reassessment | Reconcile operating economics, transition and next-year choices | Portfolio exposure, funding, support, workforce and benefit evidence |
 
-```mermaid
-flowchart LR
-    Q1[Q1 Foundation and mobilization] --> Q2[Q2 Repeatable engineering and capability]
-    Q2 --> Q3[Q3 Selective qualified expansion]
-    Q3 --> Q4[Q4 Sustainable scale and reassessment]
-    Q2 -->|Evidence gap| Q1
-    Q3 -->|Constraint or invalid hypothesis| Q2
-    Q4 -->|Correct or reprioritize| Q3
-```
+<p align="left">
+  <img src="images/section-20-1-image.png"
+       alt="Retain the Day 02 and Day 12 quarterly sequence"
+       width="100%"/>
+</p>
 
 *Figure — Conditional strategic sequence. Quarters are planning windows; actual progression requires evidence and applicable authority.*
 
@@ -952,19 +867,11 @@ Use the existing risk practices and approved enterprise risk criteria from Day 0
 
 Where delivery deteriorates, distinguish an operational incident from a broader engagement recovery or executive crisis using Day 19. The designated incident commander retains live response responsibility. The Head of Delivery coordinates recovery and portfolio implications; the FDE Deployment Lead maintains the engagement action and evidence record. Preserve historical gate decisions and separately document affected changes and required reassessment.
 
-```mermaid
-flowchart TD
-    A[Transformation or delivery deviation] --> B[Validate scope and evidence]
-    B --> C{Immediate operational or control exposure}
-    C -->|Yes| D[Existing incident and assurance routes]
-    C -->|No| E[Existing portfolio and recovery review]
-    D --> E
-    E --> F[Diagnose competing causes and dependencies]
-    F --> G[Authorized intervention and feasible baseline]
-    G --> H[Independent verification and decision]
-    H -->|Unresolved| F
-    H -->|Verified disposition| I[Permitted IND learning and workstream correction]
-```
+<p align="left">
+  <img src="images/section-21-2-image.png"
+       alt="Recovery must not be suspended for transformation"
+       width="100%"/>
+</p>
 
 Do not use the transformation schedule to close an unresolved incident, bypass verification or transfer support responsibility without acceptance. Coordinate rollback and continuity for the provider's own operating changes as well as client services.
 
@@ -1316,7 +1223,7 @@ Establish the practice around the canonical three engines and four strategic obj
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 19 — FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement](../day-19/) |
 | Current Module | Day 20 — FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership |
-| Next Module | [Day 21 — FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment](../day-21/) |
+| Next Module | Day 21 — FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment (Coming Soon) |
 
 ---
 
