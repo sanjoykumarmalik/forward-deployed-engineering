@@ -103,22 +103,11 @@ The OF-02 claims lighthouse, historical 72/100 qualification, affected G6 hold, 
 ---
 
 ## 1. FDE Delivery Excellence and Recovery Mind Map
-
-```mermaid
-flowchart TD
-    A[Delivery Excellence] --> B[Prevent and detect]
-    A --> C[Contain and diagnose]
-    A --> D[Recover and verify]
-    A --> E[Learn and prevent recurrence]
-    B --> F[Existing engagement evidence and Executive Control Tower]
-    C --> G[Enterprise XOps and assurance]
-    D --> H[Authorized engagement and portfolio decisions]
-    E --> I[Industrialization Engine and FDE CoE]
-    F --> H
-    G --> H
-    H --> I
-    I --> B
-```
+<p align="left">
+  <img src="images/section-1-image.png"
+       alt="FDE Delivery Excellence and Recovery Mind Map"
+       width="100%"/>
+</p>
 
 *Figure — Learning view of the established practice architecture. These branches are intervention concerns, not additional engines, control planes or lifecycle phases.*
 
@@ -170,23 +159,11 @@ Retain all four objectives simultaneously. A lower margin cannot justify unsafe 
 
 ![Canonical Services-Led FDE reference architecture](../day-01/images/services-led-fde-reference-architecture.png)
 
-```mermaid
-flowchart TD
-    A[Demand Engine] --> B[Authorized commitments]
-    B --> C[Deployment Engine and client-embedded pods]
-    C --> D[Client business and service owners]
-    C --> E[Engagement and XOps evidence]
-    D --> E
-    F[Global Engineering Pool and FDE CoE] --> C
-    E --> G[Existing Executive Control Tower]
-    H[Value Realization Office and Finance] --> G
-    G --> I[Existing governance and authorized decision owners]
-    I --> B
-    I --> C
-    I --> F
-    E -->|Permitted learning| J[Industrialization Engine]
-    J --> F
-```
+<p align="left">
+  <img src="images/section-3-image.png"
+       alt="Enterprise Delivery Excellence Reference Architecture"
+       width="100%"/>
+</p>
 
 *Figure — Recovery and assurance interfaces across the three engines; not a new organizational hierarchy.*
 
@@ -296,20 +273,11 @@ For each measure retain definition, unit, numerator, denominator, eligible popul
 | Shared asset version nearing retirement | Support or compatibility failure | Map consumers and coordinate migration |
 | Stale source or missing telemetry | Hidden exposure | Mark unknown; repair evidence pipeline |
 
-```mermaid
-flowchart TD
-    A[Engagement engineering and XOps records] --> E[Governed evidence integration]
-    B[Finance and contracts] --> E
-    C[Workforce and asset registry] --> E
-    D[Client value and workflow evidence] --> E
-    E --> F[Existing Executive Control Tower]
-    F --> G[Rules trends and scoped hypotheses]
-    G --> H{Mandatory risk or material exception?}
-    H -->|Yes| I[Existing authorized intervention route]
-    H -->|No| J[Monitor under existing cadence]
-    I --> K[Action evidence and effectiveness]
-    K --> E
-```
+<p align="left">
+  <img src="images/section-7-image.png"
+       alt="Leading Indicators and Early Warning Architecture"
+       width="100%"/>
+</p>
 
 Use deterministic checks for mandatory rules and financial calculations. Statistical forecasts require adequate historical evidence and validation; generative AI may summarize permitted context and propose hypotheses but may not silently change gate state, approve risk, communicate externally or allocate resources. Track false positives, missed detections, evidence freshness and detection-to-decision latency. A prediction is not a confirmed cause.
 
@@ -344,17 +312,11 @@ These conditions can coexist. An incident commander may restore safe service whi
 
 Begin with a verified timeline and evidence inventory. Separate symptoms, triggering events, contributing system conditions and untested hypotheses. Use workflow observation, value-stream mapping, dependency and critical-path analysis, Five Whys, causal diagrams, cohort comparison and fault isolation as appropriate. Five Whys alone is insufficient for correlated, sociotechnical failures.
 
-```mermaid
-flowchart LR
-    A[Schedule pressure] --> B[Excessive work in progress]
-    B --> C[Reduced verification and feedback]
-    C --> D[Defects and rework]
-    D --> A
-    B --> E[Specialist contention and overtime]
-    E --> D
-    F[Limit work and restore controls] -.-> B
-    G[Re-sequence commitments] -.-> A
-```
+<p align="left">
+  <img src="images/section-9-2-image.png"
+       alt="Investigation method"
+       width="100%"/>
+</p>
 
 *Figure — Illustrative reinforcing failure loops. Proposed interventions target systemic constraints, not individual blame.*
 
@@ -365,22 +327,11 @@ Record hypothesis, supporting and contradictory evidence, proposed discriminatin
 ---
 ## 10. Engagement Recovery Operating Workflow
 
-```mermaid
-flowchart TD
-    A[Detect material deterioration] --> B[Assign accountable coordination]
-    B --> C[Contain immediate exposure]
-    C --> D[Establish joint facts and diagnosis]
-    D --> E[Develop recovery alternatives]
-    E --> F{Authorized feasible option?}
-    F -->|No| G[Pause or negotiate orderly exit]
-    F -->|Yes| H[Approve affected scope and decisions]
-    H --> I[Execute prioritized corrective work]
-    I --> J[Independently verify outcomes]
-    J -->|Insufficient| D
-    J -->|Sufficient| K[Authorized recovery exit]
-    K --> L[IND-01 to IND-04 learning]
-    G --> L
-```
+<p align="left">
+  <img src="images/section-10-image.png"
+       alt="Engagement Recovery Operating Workflow"
+       width="100%"/>
+</p>
 
 *Figure — Temporary intervention workflow inside existing lifecycle and governance, not an alternative lifecycle or additional G-series gates.*
 
@@ -440,19 +391,11 @@ Create one integrated action plan linked to the digital thread. Each item record
 
 Use the actual client severity matrix, security response obligations and contractual response objectives. Do not introduce an incompatible SEV numbering scheme. Day 07 risk-treatment bands are separate from incident severity; a critical control override may apply regardless of calculated risk score.
 
-```mermaid
-flowchart TD
-    A[Detected incident] --> B[Designated incident commander]
-    B --> C[Technical investigation and authorized mitigation]
-    B --> D[Communications responsibility]
-    B --> E[Business impact owner]
-    B --> F[Timeline evidence and decision record]
-    G[Security privacy and legal authorities] <--> B
-    H[Head of Delivery and Account Partner] <--> D
-    H --> I[Existing executive governance]
-    C --> J[Independent recovery checks]
-    J --> E
-```
+<p align="left">
+  <img src="images/section-12-1-image.png"
+       alt="Preserve Day 06 incident classification"
+       width="100%"/>
+</p>
 
 *Figure — Incident command remains within the approved service arrangement. Executive leadership coordinates resources and business decisions without taking over live command.*
 
@@ -507,15 +450,11 @@ Keep the Architecture North Star as direction, the Envelope as authorized design
 
 ### 14.2 Engineering evidence chain
 
-```mermaid
-flowchart LR
-    A[Value hypothesis and capability] --> B[Specification and Architecture Contracts]
-    B --> C[Corrective implementation]
-    C --> D[Independent tests and evaluations]
-    D --> E[G4 readiness evidence where affected]
-    E --> F[Designated client release authorization]
-    F --> G[XOps and operational acceptance evidence]
-```
+<p align="left">
+  <img src="images/section-14-2-image.png"
+       alt="Preserve Day 06 incident classification"
+       width="100%"/>
+</p>
 
 Restore thin vertical slices and representative end-to-end evidence. A passing unit test is not proof of workflow safety, and a successful build is not production authorization.
 
@@ -534,19 +473,11 @@ Restore thin vertical slices and representative end-to-end evidence. A passing u
 
 Use Day 05 engineering, Day 06 XOps and Day 07 secure runtime controls. Do not prescribe multi-agent orchestration when deterministic or human-supervised processing can meet the requirement more safely.
 
-```mermaid
-flowchart TD
-    A[Production quality or safety signal] --> B[Scope affected cohort and version]
-    B --> C{Can authorized bounded operation continue safely?}
-    C -->|No| D[Disable affected capability and invoke fallback]
-    C -->|Yes| E[Restrict permitted behavior]
-    D --> F[Trace replay and representative regression]
-    E --> F
-    F --> G[Independent control and outcome verification]
-    G --> H{Required authorities approve?}
-    H -->|No| D
-    H -->|Yes| I[Controlled restoration and observation]
-```
+<p align="left">
+  <img src="images/section-15-image.png"
+       alt="AI Quality, Agentic Execution and Safe Degradation"
+       width="100%"/>
+</p>
 
 Possible mitigations include version rollback, removing a tool, switching to read-only recommendations, human review, routing to a manual queue, or suspending the affected workflow. Choose based on actual exposure; these are not sequential mandatory levels. Reconcile external transactions before retries. Releasing a new model or prompt is a change requiring appropriate evaluation and authorization.
 
@@ -642,19 +573,11 @@ Where two accounts require one scarce evaluator, compare urgency, contractual co
 
 Reuse the Day 11 architecture and Day 18 institutional scaling view. The Recovery View is a projection of existing evidence, not a new control tower or system of record.
 
-```mermaid
-flowchart TD
-    A[Engagement digital thread and gate records] --> E[Governed integration and metric contracts]
-    B[XOps incident and assurance evidence] --> E
-    C[Finance workforce and commitments] --> E
-    D[Value and asset exposure evidence] --> E
-    E --> F[Existing Executive Control Tower]
-    F --> G[Six dimensions and scoped exceptions]
-    G --> H[Existing governance and decision log]
-    H --> I[Authorized intervention owners]
-    I --> J[Verified action and outcome evidence]
-    J --> E
-```
+<p align="left">
+  <img src="images/section-20-image.png"
+       alt="Executive Control Tower — Recovery View"
+       width="100%"/>
+</p>
 
 | Field | Purpose |
 | :--- | :--- |
@@ -709,21 +632,11 @@ Distinguish incident closure, engagement recovery exit, G5 acceptance, G6 scale 
 
 ### 23.1 From correction to compounding capability
 
-```mermaid
-flowchart TD
-    A[Incident or delivery exception] --> B[Local containment and correction]
-    B --> C[Blameless review and causal evidence]
-    C --> D[Corrective and preventive actions]
-    D --> E[Verify local effectiveness]
-    C --> F{Permitted recurring pattern?}
-    F -->|No| G[Retain restricted local learning]
-    F -->|Yes| H[IND-01 field learning]
-    H --> I[IND-02 generalization and validation]
-    I --> J[IND-03 product management and enablement]
-    J --> K[IND-04 reuse and continuous improvement]
-    K --> L[Measure adoption and recurrence]
-    L --> H
-```
+<p align="left">
+  <img src="images/section-23-1-image.png"
+       alt="From correction to compounding capability"
+       width="100%"/>
+</p>
 
 *Figure — Improvement through existing IND-01–04 and CoE services, not a second asset lifecycle.*
 
@@ -751,18 +664,11 @@ Track recurrence within comparable exposure, time to detect and decide, verified
 
 A successful local fix may leave other consumers exposed. Day 18 established asset-version traceability and supported service ownership. Extend this mechanism rather than create a separate asset registry.
 
-```mermaid
-flowchart TD
-    A[Suspected shared asset defect] --> B[Trace version and dependency exposure]
-    B --> C[Notify authorized service and engagement owners]
-    C --> D[Local containment under client authority]
-    B --> E[CoE and service owner investigate common cause]
-    E --> F[Correct and independently verify supported version]
-    F --> G[Client-specific adoption and release decisions]
-    D --> G
-    G --> H[Verify service and workflow outcomes per consumer]
-    H --> I[Update exposure and IND-04 evidence]
-```
+<p align="left">
+  <img src="images/section-24-image.png"
+       alt="Shared Asset Exposure and Systemic Failure Recovery"
+       width="100%"/>
+</p>
 
 ### 24.1 Worked solutioning example
 
@@ -828,21 +734,11 @@ The causal relationship between quality, latency, rework and coverage remains a 
 
 ### 25.4 Recovery architecture operating view
 
-```mermaid
-flowchart TD
-    A[Authorized claims intake] --> B[Document and policy evidence validation]
-    B --> C[Human-reviewed recommendation]
-    C --> D[Authorized routine routing]
-    B -->|Invalid or uncertain evidence| E[Approved human fallback]
-    C -->|Review required or unsafe| E
-    D --> F[Workflow outcome and reconciliation]
-    E --> F
-    B --> G[Protected traces and evaluation]
-    C --> G
-    F --> G
-    G --> H[Independent verification and decision evidence]
-    H --> I[Existing G4 release G5 and G6 authorities]
-```
+<p align="left">
+  <img src="images/section-25-4-image.png"
+       alt="Recovery architecture operating view"
+       width="100%"/>
+</p>
 
 *Figure — Recovery instrumentation and safe fallback over the established logical architecture; no new autonomous settlement or denial capability.*
 
