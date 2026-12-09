@@ -1215,7 +1215,7 @@ The Head of Delivery must protect engineering quality, client authority and comm
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 15 — FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture](../day-15/) |
 | Current Module | Day 16 — FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization |
-| Next Module | Day 17 — FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership (Coming Soon) |
+| Next Module | [Day 17 — FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership](../day-17/) |
 
 ---
 
