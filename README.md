@@ -106,15 +106,15 @@ This is the authoritative publication index. Select the learning link for any pu
 
 | Day | Topic | Status | Learning material |
 |:---|:---|:---|:---|
-| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | Upcoming | Coming soon |
-| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | Upcoming | Coming soon |
-| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | Upcoming | Coming soon |
+| 18 | FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence | 🟢 Published | [![Start Day 18](https://img.shields.io/badge/Start_Day_18-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-18) |
+| 19 | FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement | 🟢 Published | [![Start Day 19](https://img.shields.io/badge/Start_Day_19-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-19) |
+| 20 | FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership | 🟢 Published | [![Start Day 20](https://img.shields.io/badge/Start_Day_20-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-20) |
 
 ### Phase 06 — Executive Leadership Capstone
 
 | Day | Topic | Status | Learning material |
 |:---|:---|:---|:---|
-| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | Upcoming | Coming soon |
+| 21 | FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment | 🟢 Published | [![Start Day 21](https://img.shields.io/badge/Start_Day_21-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-21) |
 
 ## What You Will Be Equipped to Do
 
