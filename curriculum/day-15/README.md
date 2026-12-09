@@ -886,7 +886,7 @@ The measure of enterprise FDE scaling is not the number of countries, engineers 
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 14 — FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation](../day-14/) |
 | Current Module | Day 15 — FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture |
-| Next Module | Day 16 — FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization (Coming Soon) |
+| Next Module | [Day 16 — FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization](../day-16/) |
 
 ---
 ## Community Engagement
