@@ -981,7 +981,7 @@ The ultimate leadership responsibility is to advise executives with integrity, r
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 12 — FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership](../day-12/) |
 | Current Module | Day 13 — FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning |
-| Next Module | Day 14 — FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation (Coming Soon) |
+| Next Module | [Day 14 — FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation](../day-14/) |
 
 ---
 
