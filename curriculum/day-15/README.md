@@ -92,25 +92,11 @@ The $20M annual steady-state practice mandate, canonical claims case, unresolved
 ---
 ## 1. FDE Enterprise Practice Scaling Mind Map
 
-```mermaid
-flowchart TD
-    A[Enterprise practice scaling] --> B[Market expansion and offering fit]
-    A --> C[Federated delivery and capacity]
-    A --> D[Ecosystem orchestration]
-    A --> E[Institutional capability and learning]
-    A --> F[Economics and investment]
-    A --> G[Enterprise assurance and resilience]
-    B --> H[Demand Engine]
-    C --> I[Deployment Engine]
-    D --> H
-    D --> I
-    E --> J[Industrialization Engine]
-    F --> K[Existing Executive Control Tower]
-    G --> K
-    H --> K
-    I --> K
-    J --> K
-```
+<p align="left">
+  <img src="images/section-1-image.png"
+       alt="FDE Enterprise Practice Scaling Mind Map"
+       width="100%"/>
+</p>
 
 *Figure — Day 15 leadership concerns mapped to the established practice engines and executive decision intelligence. This is a learning view, not a new engine or reporting hierarchy.*
 
@@ -161,29 +147,11 @@ These situations can coexist. They do not constitute a new numbered maturity mod
 ---
 ## 3. Enterprise Scaling Reference Architecture
 
-```mermaid
-flowchart TD
-    A[Global FDE Practice Head and existing executive governance] --> B[Demand Engine]
-    A --> C[Deployment Engine]
-    A --> D[Industrialization Engine]
-    B --> E[Account Partners and Industry FDE Leads]
-    E --> F[Qualified opportunities and approved pursuits]
-    F --> G[Head of Delivery and FDE Deployment Leads]
-    C --> G
-    G --> H[Client-embedded deployment pods and pod networks]
-    I[Global Engineering Pool and regional delivery hubs] --> H
-    D --> J[FDE Center of Excellence and supported assets]
-    J --> H
-    H --> K[Client business and service owners]
-    H --> L[Permitted field learning]
-    L --> J
-    H --> M[Authorized operational and value evidence]
-    M --> N[Day 11 Executive Control Tower]
-    N --> A
-    O[Approved ecosystem partners] --> E
-    O --> I
-    O --> J
-```
+<p align="left">
+  <img src="images/section-3-image.png"
+       alt="Enterprise Scaling Reference Architecture"
+       width="100%"/>
+</p>
 
 *Figure — Global scaling realization of the Day 03 federated TOM. Lines represent selected collaboration and evidence interfaces, not reporting lines. Client decision authorities and the full Day 03 organizational model remain authoritative.*
 
@@ -236,19 +204,11 @@ A local sales presence does not establish production access. A legal entity does
 
 ### 4.3 Progressive investment decisions
 
-```mermaid
-flowchart TD
-    A[Market and offering hypothesis] --> B[Validate demand and constraints]
-    B --> C{Evidence and feasible capacity}
-    C -->|Insufficient| D[Defer or gather evidence]
-    C -->|Sufficient| E[Approve bounded market investment]
-    E --> F[Qualify individual engagements through existing lifecycle]
-    F --> G[Evaluate actual delivery and economics]
-    G --> H{Sustained demand and supportable capability}
-    H -->|No| I[Optimize pause or exit]
-    H -->|Yes| J[Consider incremental regional investment]
-    J --> B
-```
+<p align="left">
+  <img src="images/section-4-3-image.png"
+       alt="Progressive investment decisions"
+       width="100%"/>
+</p>
 
 *Figure — Market investment decision heuristic. It introduces no additional G0–G7 engagement gates and does not grant authorization to deliver client work.*
 
@@ -311,20 +271,11 @@ No uniform onsite/offshore ratio is prescribed. Maintain one outcome backlog, co
 
 Do not equate financial pod equivalents with staffed teams. Select actual composition according to the Day 03 pod charter, Day 09 readiness, engagement scope and risk.
 
-```mermaid
-flowchart TD
-    A[Client sponsor product owner and service owner] <--> B[FDE Deployment Lead and unified backlog]
-    B --> C[Customer-proximate work]
-    B --> D[Distributed engineering work]
-    E[Global Engineering Pool] --> C
-    E --> D
-    F[CoE supported services] --> C
-    F --> D
-    C --> G[Integrated engineering and outcome evidence]
-    D --> G
-    G --> H[Existing assurance and client decisions]
-    G --> I[Executive Control Tower]
-```
+<p align="left">
+  <img src="images/section-7-image.png"
+       alt="Global Deployment Pod and Multi-Pod Architecture"
+       width="100%"/>
+</p>
 
 *Figure — Placement view of an existing deployment pod, not new pod types. Client counterparts retain their authority and are not assumed to be provider staff.*
 
@@ -370,17 +321,11 @@ Day 09 separates proficiency, capability readiness, availability and authority. 
 
 The FDE Academy remains an enablement mechanism of the CoE. Build cohorts against qualified offering demand, supervised deployment opportunities and funded mentor capacity. Establish succession coverage for lead and specialist roles; do not count a training participant as an independently deployable lead.
 
-```mermaid
-flowchart LR
-    A[Qualified scope and role-period demand] --> E[Constrained staffing recommendation]
-    B[Verified competency evidence] --> E
-    C[Availability and cost] --> E
-    D[Access authority and supervision] --> E
-    E --> F[Head of Delivery allocation]
-    F --> G[Authorized deployment]
-    G --> H[Field evidence and reassessment]
-    H --> B
-```
+<p align="left">
+  <img src="images/section-9-image.png"
+       alt="Global Workforce Intelligence and Leadership Capacity"
+       width="100%"/>
+</p>
 
 An optimizer may recommend feasible allocations using job-relevant evidence. Use authorized human decisions, workforce privacy, transparent constraints and correction mechanisms. Do not infer authority from a numerical fit score.
 
@@ -389,24 +334,11 @@ An optimizer may recommend feasible allocations using job-relevant evidence. Use
 
 Ecosystem orchestration extends the partner strategy of Days 02 and 12 and pursuit interfaces of Day 14. It is a cross-engine capability arrangement, not a fourth engine.
 
-```mermaid
-flowchart TD
-    A[Existing practice strategy and governance] --> B[Demand Engine]
-    A --> C[Deployment Engine]
-    A --> D[Industrialization Engine]
-    P[Approved partner capabilities] --> E[Joint pursuit and offering interfaces]
-    P --> F[Contracted technical and specialist services]
-    P --> G[Permitted co-developed assets and knowledge]
-    E --> B
-    F --> C
-    G --> D
-    B --> H[Client-specific authorized engagement]
-    C --> H
-    D --> H
-    H --> I[Delivery value risk and commercial evidence]
-    I --> J[Executive Control Tower and partner review]
-    J --> A
-```
+<p align="left">
+  <img src="images/section-10-image.png"
+       alt="Global Ecosystem Orchestration Reference Architecture"
+       width="100%"/>
+</p>
 
 | Partner category | Potential contribution | Primary risk |
 | :--- | :--- | :--- |
@@ -478,17 +410,11 @@ If a critical lead leaves, can an eligible successor interpret the existing Arch
 
 Extend the Day 05 harness, Day 06 XOps and Day 10 platform. Shared services are supported enablement, not mandatory centralized customer execution.
 
-```mermaid
-flowchart TD
-    A[CoE supported asset and service catalog] --> B[Version and rights verification]
-    B --> C[Authorized regional or client execution cells]
-    D[Architecture Contracts and local obligations] --> C
-    C --> E[Client-specific integration and independent verification]
-    E --> F[Existing readiness and release decisions]
-    F --> G[Local production and XOps]
-    G --> H[Permitted evidence and asset feedback]
-    H --> A
-```
+<p align="left">
+  <img src="images/section-14-image.png"
+       alt="Global Engineering Platform and Reusable IP Distribution"
+       width="100%"/>
+</p>
 
 | Share when authorized | Keep client-local or restricted when required |
 | :--- | :--- |
@@ -517,15 +443,11 @@ An L4 release may be supported only in certain environments. Do not promote by d
 
 Use the Day 10 Industrialization Engine and existing flywheel. An institutional knowledge capability is an implementation of IND-01–04, not another engine or lifecycle stage.
 
-```mermaid
-flowchart LR
-    A[Permitted field learning] --> B[Classify rights and provenance]
-    B --> C[Generalize and independently validate]
-    C --> D[CoE supported knowledge and asset catalog]
-    D --> E[Authorized discovery and consumption]
-    E --> F[New field evidence]
-    F --> A
-```
+<p align="left">
+  <img src="images/section-15-image.png"
+       alt="Institutional Knowledge and Organizational Learning"
+       width="100%"/>
+</p>
 
 Record applicability, assumptions, version, evidence, steward, expiry, client permissions and access conditions. Index only authorized content. A retrieval or AI assistant must respect identity, tenant and document entitlements; verify consequential advice against authoritative records. No cross-client access is implied by membership of the same practice.
 
@@ -616,17 +538,11 @@ Preserve Day 06 service ownership, SLOs, error budgets, AI quality and mandatory
 
 Extend the existing Day 11 Executive Control Tower with geographic, partner, offering, dependency and investment dimensions. Do not create a parallel control tower or a new control plane.
 
-```mermaid
-flowchart TD
-    A[Existing engagement and pursuit digital threads] --> E[Day 11 canonical semantic model]
-    B[Role-period capacity and regional eligibility] --> E
-    C[Partner contracts and dependency evidence] --> E
-    D[Investment and asset service records] --> E
-    E --> F[Global portfolio views and scenario analysis]
-    F --> G[Existing authorized decision forums]
-    G --> H[Accountable implementation and follow-through]
-    H --> E
-```
+<p align="left">
+  <img src="images/section-19-image.png"
+       alt="Global Executive Control Tower and Decision Rights"
+       width="100%"/>
+</p>
 
 | Six canonical performance dimensions | Global drill-down |
 | :--- | :--- |
