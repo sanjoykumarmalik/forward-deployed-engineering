@@ -98,22 +98,11 @@ The case figures, capstone decisions and simulation injects are educational assu
 
 ## 1. Enterprise FDE Leadership Capstone Mind Map
 
-```mermaid
-flowchart TD
-    C[Enterprise FDE leadership capstone] --> A[Practice foundations Days 01 to 03]
-    C --> B[Customer to production Days 04 to 07]
-    C --> D[Commercial and institutional leverage Days 08 to 12]
-    C --> E[Consulting pursuits and transformation Days 13 to 17]
-    C --> F[Scaling recovery and establishment Days 18 to 20]
-    A --> G[Integrated practice and delivery blueprint]
-    B --> G
-    D --> G
-    E --> G
-    F --> G
-    G --> H[Executive decision pack and boardroom defense]
-    H --> I[Evidence based mastery assessment]
-    I --> J[Targeted development and practice improvement]
-```
+<p align="left">
+  <img src="images/section-1-image.png"
+       alt="Enterprise FDE Leadership Capstone Mind Map"
+       width="100%"/>
+</p>
 
 *Figure — Learning synthesis, not a new practice capability hierarchy or lifecycle.*
 
@@ -190,32 +179,11 @@ The capstone uses the Services-Led path. It does not assume ownership of a clien
 
 ### 3.1 Integrated decision and evidence view
 
-```mermaid
-flowchart TD
-    S[Enterprise sponsor and practice strategy] --> T[Day 03 federated TOM]
-    C[Client Enterprise] --> D[Demand Engine DEM-01 to DEM-04]
-    T --> D
-    T --> P[Deployment Engine DEP-01 to DEP-07]
-    T --> I[Industrialization Engine IND-01 to IND-04]
-    D -->|Authorized scope and confirmed readiness| P
-    P -->|Production capability and outcome evidence| C
-    P -->|Permitted learning| I
-    I -->|Supported assets and enablement| P
-    I -->|Validated delivery capability| D
-    G[Global Delivery and Global Engineering Pool] --> P
-    E[Approved Platform Partners] --> P
-    I --> A[Practice Assets]
-    A --> P
-    X[Existing shared practice capabilities] --> D
-    X --> P
-    X --> I
-    D --> V[Executive Control Tower and existing governance]
-    P --> V
-    I --> V
-    V -->|Evidence and recommendations| S
-    C -->|Client decision and benefit evidence| V
-    S -->|Authorized decisions and funding| T
-```
+<p align="left">
+  <img src="images/section-3-1-image.png"
+       alt="Integrated decision and evidence view"
+       width="100%"/>
+</p>
 
 *Figure — Capstone integration view of the three engines and existing organizational interfaces. The Control Tower informs decisions; it does not approve client releases, accept risk, sign contracts or allocate resources autonomously.*
 
@@ -374,18 +342,11 @@ After qualification, test investment and allocation feasibility separately. Do n
 
 Day 05 establishes the engineering method. Applied AI may be part of the client solution; AI-native software engineering concerns the way engineers design, implement and verify solutions. Neither requires unrestricted agent autonomy or AI in every workflow.
 
-```mermaid
-flowchart LR
-    A[Validated workflow and outcome] --> B[Architecture North Star and Envelope]
-    B --> C[Specifications and Architecture Contracts]
-    C --> D[Governed AI native engineering harness]
-    D --> E[Implementation and independent verification]
-    E --> F[Architecture fitness and release evidence]
-    F --> G[Authorized deployment and XOps]
-    G --> H[Production and value evidence]
-    H -->|Correct assumptions or contracts| B
-    H -->|Permitted patterns| I[IND-01 to IND-04]
-```
+<p align="left">
+  <img src="images/section-8-image.png"
+       alt="AI-Native Engineering and Enterprise Architecture Integration"
+       width="100%"/>
+</p>
 
 *Figure — Capstone digital-thread view spanning Day 04 discovery, Day 05 engineering, Days 06–07 operations and assurance, and Day 10 industrialization. It is not an alternative SDLC.*
 
@@ -576,18 +537,11 @@ The Day 11 Executive Control Tower integrates evidence across the existing engin
 
 Each metric contract contains definition, numerator, denominator, scope, period, source, owner, freshness, security classification and action threshold. Show unknown status when evidence is missing. Preserve original commitments alongside authorized rebaselines. Never average a critical exception away.
 
-```mermaid
-flowchart TD
-    A[Authorized source systems and evidence references] --> B[Reconciled metric contracts and digital thread]
-    B --> C[Six dimension portfolio views]
-    B --> D[Exceptions and dependency intelligence]
-    C --> E[Executive decision pack]
-    D --> E
-    E --> F[Existing authorized decision forum or owner]
-    F --> G[Assigned action and due date]
-    G --> H[Verification of outcome]
-    H --> B
-```
+<p align="left">
+  <img src="images/section-15-1-image.png"
+       alt="Executive evidence record"
+       width="100%"/>
+</p>
 
 *Figure — Evidence-to-decision loop over the existing Control Tower, not another governance plane.*
 
@@ -658,25 +612,11 @@ Affected G6 remains held; verify existing G5 disposition. The stale-policy expla
 
 ### 18.3 Worked recovery decision
 
-```mermaid
-flowchart TD
-    O[Continuing cohort observations] --> H[Preserve affected G6 hold and authorized fallback]
-    H --> E[Preserve evidence and confirm G5 disposition]
-    E --> I[Investigate competing hypotheses]
-    I --> P[Policy versions retrieval and grounding]
-    I --> L[Latency integration and workload]
-    I --> W[Workflow fit coverage and reviewer corrections]
-    P --> D[Compare feasible corrective options]
-    L --> D
-    W --> D
-    D --> V[Independent representative verification]
-    V --> R[Existing G4 and designated release authority as applicable]
-    R --> A[Approved cohort observation and G5 disposition]
-    A --> S[Existing G6 scale optimize or stop decision]
-    V -->|Evidence insufficient| H
-    A -->|Outcomes insufficient| H
-    S -->|Authorized transition or renewal| T[Applicable G7 decision]
-```
+<p align="left">
+  <img src="images/section-18-3-image.png"
+       alt="Worked recovery decision"
+       width="100%"/>
+</p>
 
 *Figure — Recovery decision view over the established lifecycle. The affected release and acceptance routes depend on actual change scope and existing records; no gate pass is asserted.*
 
@@ -793,15 +733,11 @@ These reviews use the existing governance cadence and decision routes; they are 
 | Q3 | Selective account and industry expansion | Qualified demand, verified outcomes, capacity and viable economics |
 | Q4 | Sustainable scale and reassessment | Reconciled operating economics, support, workforce and next-year investment options |
 
-```mermaid
-flowchart LR
-    Q1[Q1 Foundation and mobilization] --> Q2[Q2 Repeatable engineering and capability]
-    Q2 --> Q3[Q3 Selective account and industry expansion]
-    Q3 --> Q4[Q4 Sustainable scale and reassessment]
-    Q2 -->|Capability or evidence gap| Q1
-    Q3 -->|Capacity or economic constraint| Q2
-    Q4 -->|Reprioritize or correct| Q3
-```
+<p align="left">
+  <img src="images/section-21-image.png"
+       alt="Twelve-Month Strategic Roadmap and Conditional Scale"
+       width="100%"/>
+</p>
 
 *Figure — Day 20 strategic sequence; progression is conditional rather than calendar-mandated.*
 
@@ -839,19 +775,11 @@ The 15 rows are consolidated capstone artifact groups, not new organizational ca
 
 ### 22.3 Capstone digital thread
 
-```mermaid
-flowchart LR
-    S[Strategic objective] --> O[Offering and opportunity]
-    O --> C[Canonical capability and owner]
-    C --> A[Architecture decision and obligation]
-    A --> E[Engineering and assurance evidence]
-    E --> D[Existing authorized decision]
-    D --> R[Operation adoption and value evidence]
-    R --> I[Permitted institutional learning]
-    I --> S
-    F[Cost capacity funding and dependencies] --> D
-    F --> C
-```
+<p align="left">
+  <img src="images/section-22-3-image.png"
+       alt="Capstone digital thread"
+       width="100%"/>
+</p>
 
 *Figure — Traceability view spanning earlier artifacts. An arrow indicates an evidence or decision relationship, not a new lifecycle gate.*
 
