@@ -1223,7 +1223,7 @@ Establish the practice around the canonical three engines and four strategic obj
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 19 — FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement](../day-19/) |
 | Current Module | Day 20 — FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership |
-| Next Module | Day 21 — FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment (Coming Soon) |
+| Next Module | [Day 21 — FDE Enterprise Leadership Capstone, Integrated Practice Architecture, Boardroom Simulation & Mastery Assessment](../day-21/) |
 
 ---
 
