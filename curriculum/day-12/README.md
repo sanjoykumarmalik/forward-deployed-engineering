@@ -1079,7 +1079,7 @@ The ultimate leadership responsibility is to build an enterprise that can repeat
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 11 — FDE Portfolio Management, Enterprise Delivery Excellence, Strategic Account Expansion & Executive Control Tower](../day-11/) |
 | Current Module | Day 12 — FDE Enterprise Transformation Strategy, Global Practice Scaling, Competitive Differentiation & Executive Leadership |
-| Next Module | Day 13 — FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning (Coming Soon) |
+| Next Module | [Day 13 — FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning](../day-13/) |
 
 ---
 ## Community Engagement
