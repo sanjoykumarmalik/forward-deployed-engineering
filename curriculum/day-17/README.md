@@ -1077,7 +1077,7 @@ Executive trust grows when difficult facts are disclosed early, commitments rema
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 16 — FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization](../day-16/) |
 | Current Module | Day 17 — FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership |
-| Next Module | Day 18 — FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence (Coming Soon) |
+| Next Module | [Day 18 — FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence](../day-18/) |
 
 ---
 ## Community Engagement
