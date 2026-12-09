@@ -1112,7 +1112,7 @@ The ultimate leadership responsibility is to protect the integrity of the commit
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 13 — FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning](../day-13/) |
 | Current Module | Day 14 — FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation |
-| Next Module | Day 15 — FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture (Coming Soon) |
+| Next Module | [Day 15 — FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture](../day-15/) |
 
 ---
 
