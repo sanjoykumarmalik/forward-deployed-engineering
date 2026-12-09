@@ -24,7 +24,7 @@ For Practice Heads, Heads of Delivery and Technology Leaders
 
 ## Publication Progress
 
-![Publication Progress](https://img.shields.io/badge/Published-12_of_21-2b5cff?style=for-the-badge)
+![Publication Progress](https://img.shields.io/badge/Published-17_of_21-2b5cff?style=for-the-badge)
 
 The masterclass follows a progressive publication model. The complete roadmap is available now; each learning module will be published in this repository as it is released. Upcoming modules are not linked until their learning materials are available.
 
@@ -96,11 +96,11 @@ This is the authoritative publication index. Select the learning link for any pu
 
 | Day | Topic | Status | Learning material |
 |:---|:---|:---|:---|
-| 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | Upcoming | Coming soon |
-| 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | Upcoming | Coming soon |
-| 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | Upcoming | Coming soon |
-| 16 | FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization | Upcoming | Coming soon |
-| 17 | FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership | Upcoming | Coming soon |
+| 13 | FDE Strategic Consulting, Enterprise Opportunity Assessment, AI Transformation Advisory & Executive Solutioning | 🟢 Published | [![Start Day 13](https://img.shields.io/badge/Start_Day_13-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-13) |
+| 14 | FDE Large-Deal Leadership, Strategic Pursuits, Commercial Solutioning, Negotiation & Enterprise Account Transformation | 🟢 Published | [![Start Day 14](https://img.shields.io/badge/Start_Day_14-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-14) |
+| 15 | FDE Enterprise Practice Scaling, Global Expansion, Ecosystem Orchestration & Institutional Capability Architecture | 🟢 Published | [![Start Day 15](https://img.shields.io/badge/Start_Day_15-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-15) |
+| 16 | FDE AI-Native Enterprise Transformation, Organizational Change Management, Customer Adoption & Sustainable Business Value Realization | 🟢 Published | [![Start Day 16](https://img.shields.io/badge/Start_Day_16-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-16) |
+| 17 | FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership | 🟢 Published | [![Start Day 17](https://img.shields.io/badge/Start_Day_17-2b5cff?style=for-the-badge)](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum/day-17) |
 
 ### Phase 05 — Institutional Scaling, Recovery & Transformation Leadership
 
