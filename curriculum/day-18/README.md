@@ -1237,7 +1237,7 @@ Industrialization is successful when subsequent engagements can deliver comparab
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 17 — FDE Executive Leadership, Strategic Account Governance, CXO Advisory & Enterprise Transformation Partnership](../day-17/) |
 | Current Module | Day 18 — FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence |
-| Next Module | Day 19 — FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement (Coming Soon) |
+| Next Module | [Day 19 — FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement](../day-19/) |
 
 ---
 
