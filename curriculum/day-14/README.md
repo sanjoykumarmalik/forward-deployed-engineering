@@ -96,24 +96,11 @@ The $20M annual steady-state practice mandate, canonical insurance claims case, 
 
 ## 1. FDE Large-Deal Leadership Mind Map
 
-```mermaid
-flowchart TD
-    A[Large-deal leadership] --> B[Strategic pursuit and qualification]
-    A --> C[Executive influence and win strategy]
-    A --> D[Integrated solution and commercial design]
-    A --> E[Negotiation and contract alignment]
-    A --> F[Delivery readiness and assurance]
-    A --> G[Value realization and account expansion]
-    B --> H[Demand Engine]
-    C --> H
-    D --> H
-    D --> I[Deployment Engine]
-    E --> H
-    F --> I
-    G --> I
-    G --> J[Industrialization Engine]
-    J --> H
-```
+<p align="left">
+  <img src="images/section-1-image.png"
+       alt="FDE Large-Deal Leadership Mind Map"
+       width="100%"/>
+</p>
 
 *Figure — Day 14 learning concerns mapped to the existing engines. The branches are not new capabilities or governance authorities.*
 
@@ -180,26 +167,11 @@ The Client Enterprise supplies business context and reserved authorities; the Fo
 
 ### 3.2 Logical pursuit flow
 
-```mermaid
-flowchart TD
-    A[Day 13 advisory evidence] --> B[DEM-01 Market and account intelligence]
-    B --> C[DEM-02 Offering management]
-    C --> D[DEM-03 Opportunity qualification]
-    D --> E{Invest in pursuit}
-    E -->|Defer or redirect| F[Record disposition]
-    E -->|Proceed conditionally| G[DEM-04 Pursuit and commercial shaping]
-    H[DEP feasibility and capacity evidence] --> G
-    I[IND supported asset evidence] --> G
-    J[Finance legal and assurance interfaces] --> G
-    G --> K[Proposal and negotiation]
-    K --> L{Authorized bounded commitment}
-    L -->|Rework or decline| G
-    L -->|Entry conditions satisfied| M[G0 Engagement authorization]
-    M --> N[Canonical engagement lifecycle]
-    N --> O[Verified outcomes and permitted learning]
-    O --> B
-    O --> I
-```
+<p align="left">
+  <img src="images/section-3-2-image.png"
+       alt="Logical pursuit flow"
+       width="100%"/>
+</p>
 
 *Figure — Pursuit investment and negotiation precede or accompany bounded engagement commitments. Discovery may itself be contracted and authorized before a broader proposal is possible. This is not a second gated lifecycle.*
 
@@ -364,21 +336,11 @@ Maintain a requirement-response matrix: requirement ID, interpretation, complian
 
 ## 9. Integrated Large-Deal Solution Architecture
 
-```mermaid
-flowchart TD
-    A[Validated business capability and value hypothesis] --> B[Architecture North Star and alternatives]
-    B --> C[Architecture Envelope and Contracts]
-    C --> D[Work packages and acceptance evidence]
-    D --> E[Pod and role-period capacity]
-    D --> F[Engineering assurance and XOps scope]
-    E --> G[Risk-adjusted estimate and commercial terms]
-    F --> G
-    H[Supported assets and partner obligations] --> G
-    G --> I[Jointly reviewed proposition]
-    I --> J[Authorized contract and engagement evidence]
-    J --> K[Delivery telemetry and benefit evidence]
-    K --> A
-```
+<p align="left">
+  <img src="images/section-9-image.png"
+       alt="Integrated Large-Deal Solution Architecture"
+       width="100%"/>
+</p>
 
 *Figure — Traceability of solution and commercial commitments. These are connected design concerns, not new canonical architecture planes.*
 
@@ -621,18 +583,11 @@ G4 establishes readiness; designated client release authorization is separate; G
 
 ### 16.1 Extend the Day 04 digital thread
 
-```mermaid
-flowchart LR
-    A[Opportunity and hypothesis] --> B[Proposal requirement]
-    B --> C[Approved commercial commitment]
-    C --> D[Scope and architecture record]
-    D --> E[Engineering and evaluation evidence]
-    E --> F[Readiness and release records]
-    F --> G[Operational acceptance]
-    G --> H[Telemetry and benefit validation]
-    H --> I[Scale or exit decision]
-    I --> J[Authorized account roadmap]
-```
+<p align="left">
+  <img src="images/section-16-1-image.png"
+       alt="Extend the Day 04 digital thread"
+       width="100%"/>
+</p>
 
 Link records using stable identifiers, version, owner, source evidence and approval status. Distinguish proposal assumptions from contractual obligations, internal engineering forecasts and actual accepted results. Where commitments change, preserve the previous baseline and the authorized amendment. A proposal promise that did not enter the approved contract must be reconciled explicitly.
 
@@ -673,25 +628,11 @@ The existing pod sizes are starting assumptions rather than staffing quotas. Ret
 
 ### 18.2 Transformation pod network — orchestration view
 
-```mermaid
-flowchart TD
-    A[Client sponsor and designated client authorities] --> B[Joint transformation decisions]
-    C[Account Partner and Head of Delivery] --> B
-    B --> D[Coordinating FDE Deployment Lead]
-    D --> E[Deployment pod A]
-    D --> F[Deployment pod B]
-    D --> G[Deployment pod C]
-    H[Global Engineering Pool and supported shared services] --> E
-    H --> F
-    H --> G
-    E --> I[Integrated outcome and dependency map]
-    F --> I
-    G --> I
-    I --> J[Assurance XOps and benefit evidence]
-    J --> B
-    J --> K[Day 11 Executive Control Tower]
-    J --> L[Permitted learning to FDE Center of Excellence]
-```
+<p align="left">
+  <img src="images/section-18-2-image.png"
+       alt="Extend the Day 04 digital thread"
+       width="100%"/>
+</p>
 
 *Figure — A coordination view over the Day 03 federated TOM. Pod labels are illustrative; shared services and assurance apply across the network. The coordinating assignment does not create a new canonical role or supersede reserved authorities.*
 
@@ -1182,4 +1123,3 @@ Share your perspectives, questions and professional experiences in the [GitHub D
 Report content inaccuracies or suggest improvements through [GitHub Issues](https://github.com/sanjoykumarmalik/forward-deployed-engineering/issues).
 
 **Star** this repository to bookmark the masterclass, **Watch** to follow upcoming publications, and **Share** this open knowledge initiative with your professional network.
-
