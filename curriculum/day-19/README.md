@@ -1216,7 +1216,7 @@ The ultimate leadership capability is to convert every verified recovery into su
 | Complete Curriculum | [21-Day Executive Learning Journey](https://github.com/sanjoykumarmalik/forward-deployed-engineering/tree/main/curriculum) |
 | Previous Module | [Day 18 — FDE Global Practice Scaling, Capability Industrialization, Reusable IP, Centers of Excellence & Delivery Excellence](../day-18/) |
 | Current Module | Day 19 — FDE Delivery Excellence, Troubled Engagement Recovery, Crisis Leadership & Continuous Improvement |
-| Next Module | Day 20 — FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership (Coming Soon) |
+| Next Module | [Day 20 — FDE Enterprise Transformation, Practice Establishment, Strategic Roadmap & Organizational Change Leadership](../day-20/) |
 
 ---
 ## Community Engagement
