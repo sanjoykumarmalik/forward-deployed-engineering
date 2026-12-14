@@ -38,6 +38,12 @@ Establishing a successful FDE practice requires more than deploying engineers cl
 
 This **21-Day Accelerated Executive Masterclass** is designed to help practice and delivery leaders establish, operate, govern, commercialize, industrialize and scale enterprise FDE capabilities. It emphasizes actionable mental models, architectures, decision frameworks, playbooks and scenario-based executive solutioning rather than generic theoretical knowledge.
 
+---
+
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/the-boardroom-ai-handbook/main/book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+
+---
+
 ## Who Should Attend?
 
 | Target audience | Leadership objective |
