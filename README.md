@@ -166,6 +166,22 @@ This is the authoritative publication index. Select the learning link for any pu
 
 Additional frameworks, reference architectures, playbooks and templates may be introduced as the masterclass evolves.
 
+---
+
+## Disclaimer
+
+This masterclass, including its frameworks, operating models, delivery methodologies, governance mechanisms, commercial models, assessment tools, templates, and executive simulations, is provided “as is,” without warranty of any kind, for educational and professional development purposes only.
+
+The masterclass was developed using generative AI under human direction and may contain inaccuracies, omissions, or outdated information. All scenarios, financial projections, performance metrics, maturity assessments, and business outcomes are illustrative and do not represent guaranteed results or universally applicable industry standards.
+
+Participants are responsible for independently evaluating and adapting the recommendations to their organizational context, business strategy, customer commitments, operational capabilities, risk appetite, and applicable legal, regulatory, and contractual obligations.
+
+Completion of this masterclass does not constitute an accredited professional certification or guarantee leadership competency, organizational readiness, commercial success, or delivery performance.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for financial losses, strategic or operational decisions, delivery failures, contractual disputes, reputational damage, or other adverse consequences arising from the use of or reliance on these materials.
+
+Participants should exercise independent professional judgment, conduct appropriate due diligence, and seek qualified advice wherever necessary.
+
 ## Open Knowledge Initiative
 
 The Forward Deployed Engineering Executive Masterclass is an open knowledge initiative dedicated to advancing enterprise engineering, technology leadership and delivery excellence through accessible, practical and continuously evolving learning resources.
@@ -210,13 +226,6 @@ Engage with the masterclass community, explore learning resources and contribute
 **Watch** to follow upcoming publications, and
 
 **Share** this open knowledge initiative with your professional network.
-
-
-## About the Author
-
-**Sanjoy Kumar Malik** — Senior Technology & Architecture Leader; TOGAF 10 Certified Enterprise Architecture Practitioner; AWS Certified Solutions Architect – Professional; creator of the 28-Category AI Architecture Decision Framework (28-CAADF).
-
-[GitHub Profile](https://github.com/sanjoykumarmalik) · [Personal Website](https://sanjoykumarmalik.com/)
 
 ---
 
