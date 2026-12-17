@@ -180,7 +180,7 @@ The Forward Deployed Engineering Executive Masterclass is an open knowledge init
 
 ### Content Development Philosophy
 
-This masterclass adopts a human-led, AI-assisted knowledge engineering approach, combining enterprise architecture principles, technology leadership perspectives, structured research and practical scenario-based learning.
+This masterclass adopts a human-led, AI-generated knowledge engineering approach, combining enterprise architecture principles, technology leadership perspectives, structured research and practical scenario-based learning.
 
 Generative AI serves as an accelerator for knowledge synthesis, conceptual exploration, content development and editorial refinement, while human judgment and editorial oversight guide curriculum design, learning objectives, critical evaluation and enterprise applicability.
 
